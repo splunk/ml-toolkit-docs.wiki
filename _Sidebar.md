@@ -1,14 +1,14 @@
 **Home**
 
-    [[Overview]]
+* [[Overview]]
 
-    [[Release notes]]
+* [[Release notes]]
 
-    [[Release-Notes]]
+* [[Release-Notes]]
 
-    [[Release_notes]]
+* [[Release_notes]]
 
-    [[Third-party-software-credits]]
+* [[Third-party-software-credits]]
 
 **Getting started**
 
