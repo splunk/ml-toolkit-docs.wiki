@@ -4,6 +4,10 @@
 
     [[Release notes]]
 
+    [[Release-Notes]]
+
+    [[Release_notes]]
+
     [[Third-party-software-credits]]
 
 **Getting started**
