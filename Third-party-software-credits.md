@@ -62,7 +62,7 @@ The Machine Learning Toolkit and Showcase app contains some libraries that were 
 
 <h3 id="Anaconda">Anaconda</h3>
 
-[http://continuum.io/]()
+[http://continuum.io/](http://continuum.io/)
 
 Anaconda (included by miniconda-3.10.1)
 
@@ -71,7 +71,7 @@ Anaconda ("the Software Product") and accompanying documentation is licensed and
 In addition to Continuum-licensed software, the Software product contains a collection of software packages from other sources ("Other Vendor Tools"). Continuum may also distribute updates to these packages on an "as is" basis and subject to their individual license agreements. These licenses are available either in the package itself or at http://docs.continuum.io/anaconda/pkg-docs.html. Continuum reserves the right to change which Other Vendor Tools are provided in Anaconda.
 
 <h3 id="cffi">cffi</h3>
-[http://cffi.readthedocs.org/]()
+[http://cffi.readthedocs.org/](http://cffi.readthedocs.org/)
 
 cffi version 1.1.2
 
@@ -95,7 +95,7 @@ THE SOFTWARE.
 
 <h3 id="conda">conda</h3>
 
-[http://conda.pydata.org/docs/]()
+[http://conda.pydata.org/docs/](http://conda.pydata.org/docs/)
 
 conda version 3.10.1
 
@@ -111,7 +111,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 <h3 id="conda-env">conda-env</h3>
 
-[https://github.com/conda/conda-env/]()
+[https://github.com/conda/conda-env/](https://github.com/conda/conda-env/)
 
 conda-env version 2.1.4
 
@@ -142,7 +142,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 <h3 id="cryptography">cryptography</h3>
 
-[https://github.com/pyca/cryptography]()
+[https://github.com/pyca/cryptography](https://github.com/pyca/cryptography)
 
 cryptography version 0.9.1
 
@@ -175,7 +175,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 <h3 id="libffi">libffi</h3>
-[https://sourceware.org/libffi/]()
+[https://sourceware.org/libffi/](https://sourceware.org/libffi/)
 
 libffi version 3.0.13
 
@@ -205,11 +205,11 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 libgfortran.so.1.0.0 (included by miniconda)
 
-[http://www.gnu.org/licenses/gcc-exception-3.1.html]()
+[http://www.gnu.org/licenses/gcc-exception-3.1.html](http://www.gnu.org/licenses/gcc-exception-3.1.html)
 
 <h3 id="libxml2">libxml2</h3>
 
-[http://xmlsoft.org/]()
+[http://xmlsoft.org/](http://xmlsoft.org/)
 
 libxml2 version 2.9.2
 
@@ -239,7 +239,7 @@ ings in this Software without prior written authorization from him.
 
 <h3 id="libxslt">libxslt</h3>
 
-[http://xmlsoft.org/libxslt/]()
+[http://xmlsoft.org/libxslt/](http://xmlsoft.org/libxslt/)
 
 libxslt version 1.1.28
 
@@ -267,7 +267,7 @@ be used in advertising or otherwise to promote the sale, use or other deal-
 ings in this Software without prior written authorization from him.
 
 <h3 id="lxml">lxml</h3>
-[http://lxml.de/]()
+[http://lxml.de/](http://lxml.de/)
 
 lxml version 3.4.4
 
@@ -303,7 +303,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 <h3 id="NumPy">NumPy</h3>
 
-[http://www.numpy.org/]()
+[http://www.numpy.org/](http://www.numpy.org/)
 
 NumPy version 1.9.2
 
@@ -322,7 +322,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 <h3 id="OpenBLAS">OpenBLAS</h3>
 
-[http://www.openblas.net/]()
+[http://www.openblas.net/](http://www.openblas.net/)
 
 OpenBLAS version 0.2.14
 
@@ -357,7 +357,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE
 USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 <h3 id="OpenSSL">OpenSSL</h3>
-[https://www.openssl.org/]()
+[https://www.openssl.org/](https://www.openssl.org/)
 
 OpenSSL version 1.0.1k
 
@@ -473,7 +473,7 @@ copied and put under another distribution licence
 
 <h3 id="pandas">pandas</h3>
 
-[http://pandas.pydata.org/]()
+[http://pandas.pydata.org/](http://pandas.pydata.org/)
 
 pandas version 0.16.2
 
@@ -495,7 +495,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER AND CONTRIBUTORS "AS IS" AND A
 
 <h3 id="Patsy">Patsy</h3>
 
-[https://patsy.readthedocs.org/en/latest/]()
+[https://patsy.readthedocs.org/](https://patsy.readthedocs.org/)
 
 Patsy version 0.4.0
 
@@ -580,7 +580,7 @@ changes. For this, see comments in patsy/compat.py.
 
 <h3 id="pycosat">pycosat</h3>
 
-[https://github.com/ContinuumIO/pycosat]()
+[https://github.com/ContinuumIO/pycosat](https://github.com/ContinuumIO/pycosat)
 
 pycosat version 0.6.1
 
@@ -606,7 +606,7 @@ IN THE SOFTWARE.
 
 <h3 id="pycparser">pycparser</h3>
 
-[https://github.com/eliben/pycparser]()
+[https://github.com/eliben/pycparser](https://github.com/eliben/pycparser)
 
 pycparser version 2.14
 
@@ -637,7 +637,7 @@ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT
 OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 <h3 id="pyOpenSSL">pyOpenSSL</h3>
-[https://github.com/pyca/pyopenssl]()
+[https://github.com/pyca/pyopenssl](https://github.com/pyca/pyopenssl)
 
 pyOpenSSL version 0.15.1
 
@@ -655,7 +655,7 @@ limitations under the License.
 
 <h3 id="Python">Python</h3>
 
-[https://www.python.org/psf/]()
+[https://www.python.org/psf/](https://www.python.org/psf/)
 
 Python version 2.7.10
 
@@ -677,7 +677,7 @@ By copying, installing or otherwise using Python 2.7.10, Licensee agrees to be b
 
 <h3 id="python-dateutil">python-dateutil</h3>
 
-[https://dateutil.readthedocs.org/en/latest/]()
+[https://dateutil.readthedocs.org/](https://dateutil.readthedocs.org/)
 
 python-dateutil version 2.4.2
 
@@ -717,7 +717,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 <h3 id="pytz">pytz</h3>
 
-[http://pythonhosted.org/pytz/]()
+[http://pythonhosted.org/pytz/](http://pythonhosted.org/pytz/)
 
 pytz version 2015.4
 
@@ -743,7 +743,7 @@ DEALINGS IN THE SOFTWARE.
 
 <h3 id="PyYAML">PyYAML</h3>
 
-[http://pyyaml.org/]()
+[http://pyyaml.org/](http://pyyaml.org/)
 
 PyYAML version 3.11
 
@@ -769,7 +769,7 @@ SOFTWARE.
 
 <h3 id="Requests">Requests</h3>
 
-[https://github.com/kennethreitz/requests]()
+[https://github.com/kennethreitz/requests](https://github.com/kennethreitz/requests)
 
 Requests version 2.6.0
 
@@ -783,7 +783,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
 
 <h3 id="scikit-learn">scikit-learn</h3>
 
-[http://scikit-learn.org/]()
+[http://scikit-learn.org/](http://scikit-learn.org/)
 
 scikit-learn version 0.16.1
 
@@ -803,7 +803,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 <h3 id="SciPy">SciPy</h3>
 
-[http://scipy.org/]()
+[http://scipy.org/](http://scipy.org/)
 
 SciPy version 0.16.0
 
@@ -825,7 +825,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 <h3 id="six">six</h3>
 
-[https://pypi.python.org/pypi/six/]()
+[https://pypi.python.org/pypi/six/](https://pypi.python.org/pypi/six/)
 
 six version 1.9.0
 
@@ -850,7 +850,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 <h3 id="Statsmodels">Statsmodels</h3>
 
-[http://statsmodels.sourceforge.net/]()
+[http://statsmodels.sourceforge.net/](http://statsmodels.sourceforge.net/)
 
 Statsmodels version 0.6.1
 
@@ -889,7 +889,7 @@ DAMAGE.
 
 <h3 id="YAML">YAML</h3>
 
-[http://pyyaml.org/wiki/LibYAML]()
+[http://pyyaml.org/wiki/LibYAML](http://pyyaml.org/wiki/LibYAML)
 
 YAML version 0.1.4
 
@@ -915,7 +915,7 @@ SOFTWARE.
 
 <h3 id="zlib">zlib</h3>
 
-[http://zlib.net/]()
+[http://zlib.net/](http://zlib.net/)
 
 zlib version 1.2.8
 
