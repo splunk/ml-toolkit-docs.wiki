@@ -2,13 +2,13 @@
 
 The Machine Learning Toolkit and Showcase app contains some libraries that were written by others, and are being redistributed as part of the app, under their respective open source licenses. We want to thank the contributors to these projects.
 
-* [Anaconda](#Anaconda)
+* [Anaconda](#anaconda)
 
 * [cffi](#cffi)
 
 * [conda](#conda)
 
-* [conda-env](#conda-env)
+* [conda-env](#condaenv)
 
 * [cryptography](#cryptography)
 
@@ -22,45 +22,45 @@ The Machine Learning Toolkit and Showcase app contains some libraries that were 
 
 * [lxml](#lxml)
 
-* [NumPy](#NumPy)
+* [NumPy](#numpy)
 
-* [OpenBLAS](#OpenBLAS)
+* [OpenBLAS](#openblas)
 
-* [OpenSSL](#OpenSSL)
+* [OpenSSL](#openssl)
 
 * [pandas](#pandas)
 
-* [Patsy](#Patsy)
+* [Patsy](#patsy)
 
 * [pycosat](#pycosat)
 
 * [pycparser](#pycparser)
 
-* [pyOpenSSL](#pyOpenSSL)
+* [pyOpenSSL](#pyopenssl)
 
-* [Python](#Python)
+* [Python](#python)
 
-* [python-dateutil](#python-dateutil)
+* [python-dateutil](#pythondateutil)
 
 * [pytz](#pytz)
 
-* [PyYAML](#PyYAML)
+* [PyYAML](#pyyaml)
 
-* [Requests](#Requests)
+* [Requests](#requests)
 
-* [scikit-learn](#scikit-learn)
+* [scikit-learn](#scikitlearn)
 
-* [SciPy](#SciPy)
+* [SciPy](#scipy)
 
 * [six](#six)
 
-* [Statsmodels](#Statsmodels)
+* [Statsmodels](#statsmodels)
 
-* [YAML](#YAML)
+* [YAML](#yaml)
 
 * [zlib](#zlib)
 
-<h3 id="Anaconda">Anaconda</h3>
+<h3 id="anaconda">Anaconda</h3>
 
 [http://continuum.io/](http://continuum.io/)
 
@@ -109,7 +109,7 @@ Redistribution and use in source and binary forms, with or without modification,
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL CONTINUUM ANALYTICS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-<h3 id="conda-env">conda-env</h3>
+<h3 id="condaenv">conda-env</h3>
 
 [https://github.com/conda/conda-env/](https://github.com/conda/conda-env/)
 
@@ -301,7 +301,7 @@ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-<h3 id="NumPy">NumPy</h3>
+<h3 id="numpy">NumPy</h3>
 
 [http://www.numpy.org/](http://www.numpy.org/)
 
@@ -320,7 +320,7 @@ Redistribution and use in source and binary forms, with or without modification,
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-<h3 id="OpenBLAS">OpenBLAS</h3>
+<h3 id="openblas">OpenBLAS</h3>
 
 [http://www.openblas.net/](http://www.openblas.net/)
 
@@ -356,7 +356,7 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE
 USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-<h3 id="OpenSSL">OpenSSL</h3>
+<h3 id="openssl">OpenSSL</h3>
 [https://www.openssl.org/](https://www.openssl.org/)
 
 OpenSSL version 1.0.1k
@@ -493,7 +493,7 @@ Redistribution and use in source and binary forms, with or without modification,
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-<h3 id="Patsy">Patsy</h3>
+<h3 id="patsy">Patsy</h3>
 
 [https://patsy.readthedocs.org/](https://patsy.readthedocs.org/)
 
@@ -636,7 +636,7 @@ HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
 LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT 
 OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-<h3 id="pyOpenSSL">pyOpenSSL</h3>
+<h3 id="pyopenssl">pyOpenSSL</h3>
 [https://github.com/pyca/pyopenssl](https://github.com/pyca/pyopenssl)
 
 pyOpenSSL version 0.15.1
@@ -653,7 +653,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-<h3 id="Python">Python</h3>
+<h3 id="python">Python</h3>
 
 [https://www.python.org/psf/](https://www.python.org/psf/)
 
@@ -675,7 +675,7 @@ Nothing in this License Agreement shall be deemed to create any relationship of 
 
 By copying, installing or otherwise using Python 2.7.10, Licensee agrees to be bound by the terms and conditions of this License Agreement.
 
-<h3 id="python-dateutil">python-dateutil</h3>
+<h3 id="pythondateutil">python-dateutil</h3>
 
 [https://dateutil.readthedocs.org/](https://dateutil.readthedocs.org/)
 
@@ -741,7 +741,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-<h3 id="PyYAML">PyYAML</h3>
+<h3 id="pyyaml">PyYAML</h3>
 
 [http://pyyaml.org/](http://pyyaml.org/)
 
@@ -767,7 +767,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-<h3 id="Requests">Requests</h3>
+<h3 id="requests">Requests</h3>
 
 [https://github.com/kennethreitz/requests](https://github.com/kennethreitz/requests)
 
@@ -781,7 +781,7 @@ Licensed under the Apache License, Version 2.0 (the "License"); you may not use 
 
 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 
-<h3 id="scikit-learn">scikit-learn</h3>
+<h3 id="scikitlearn">scikit-learn</h3>
 
 [http://scikit-learn.org/](http://scikit-learn.org/)
 
@@ -801,7 +801,7 @@ Redistribution and use in source and binary forms, with or without modification,
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-<h3 id="SciPy">SciPy</h3>
+<h3 id="scipy">SciPy</h3>
 
 [http://scipy.org/](http://scipy.org/)
 
@@ -848,7 +848,7 @@ COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
 IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-<h3 id="Statsmodels">Statsmodels</h3>
+<h3 id="statsmodels">Statsmodels</h3>
 
 [http://statsmodels.sourceforge.net/](http://statsmodels.sourceforge.net/)
 
@@ -887,7 +887,7 @@ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
 OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
 DAMAGE.
 
-<h3 id="YAML">YAML</h3>
+<h3 id="yaml">YAML</h3>
 
 [http://pyyaml.org/wiki/LibYAML](http://pyyaml.org/wiki/LibYAML)
 
