@@ -3,13 +3,13 @@
   <ul>
     <p><a href="/Release-Notes">Release notes</a></p>
     <p><a href="/Third-party-software-credits">Third-party software credits</a></p>
-  </ul>
+  </ul></br>
 <p>Getting started</p>
   <ul>
     <p><a href="/tbd">How to use the app</a></p>
     <p><a href="/Data-sets">Data sets</a></p>
     <p><a href="/Custom-search-commands">Custom search commands</a></p>
-  </ul>
+  </ul></br>
 <p>Showcases</p>
   <ul>
     <p><a href="/showcase_linear_regression">Predict numeric fields</a></p>
