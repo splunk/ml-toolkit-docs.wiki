@@ -2,7 +2,7 @@
 
     [[Overview]]
 
-    [[Release-Notes]]
+    [[Release notes]]
 
     [[Third-party-software-credits]]
 
