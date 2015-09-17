@@ -2,6 +2,36 @@
 
 The Machine Learning Toolkit and Showcase app contains some libraries that were written by others, and are being redistributed as part of the app, under their respective open source licenses. We want to thank the contributors to these projects.
 
+* [[Anaconda|anaconda]]
+* [[cffi|cffi]]
+* [[conda|conda]]
+* [[conda-env|condaenv]]
+* [[cryptography|cryptography]]
+* [[libffi|libffi]]
+* [[libgfortran.so.1.0.0|libgfortran]]
+* [[libxml2|libxml2]]
+* [[libxslt|libxslt]]
+* [[lxml|lxml]]
+* [[NumPy|numpy]]
+* [[OpenBLAS|openblas]]
+* [[OpenSSL|openssl]]
+* [[pandas|pandas]]
+* [[Patsy|patsy]]
+* [[pycosat|pycosat]]
+* [[pycparser|pycparser]]
+* [[pyOpenSSL|pyopenssl]]
+* [[Python|python]]
+* [[python-dateutil|pythondateutil]]
+* [[pytz|pytz]]
+* [[PyYAML|pyyaml]]
+* [[Requests|requests]]
+* [[scikit-learn|scikitlearn]]
+* [[SciPy|scipy]]
+* [[six|six]]
+* [[Statsmodels|statsmodels]]
+* [[YAML|yaml]]
+* [[zlib|zlib]]
+
 <h3 id="anaconda">Anaconda</h3>
 
 [http://continuum.io/](http://continuum.io/)
