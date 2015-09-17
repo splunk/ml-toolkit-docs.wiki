@@ -1,7 +1,7 @@
 <ul>
 <p>Home</p>
   <ul>
-    <p><a href="/home">Overview</a></p>
+    <p><a href="https://github.com/splunk/ml-toolkit-docs/wiki">Overview</a></p>
     <p><a href="/Release-Notes">Release notes</a></p>
     <p><a href="/Third-party-software-credits">Third-party software credits</a></p>
   </ul>
