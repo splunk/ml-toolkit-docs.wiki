@@ -14,7 +14,7 @@ The Machine Learning Toolkit and Showcase app contains some libraries that were 
 
 * [libffi](#libffi)
 
-* [libgfortran.so.1.0.0](#libgfortran.so.1.0.0)
+* [libgfortran.so.1.0.0](#libgfortran)
 
 * [libxml2](#libxml2)
 
@@ -201,13 +201,11 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-<h3 id="libgfortran.so.1.0.0">libgfortran.so.1.0.0</h3>
+<h3 id="libgfortran">libgfortran.so.1.0.0</h3>
 
-Library URL?
+libgfortran.so.1.0.0 (included by miniconda)
 
-libgfortran.so.1.0.0 version (included by miniconda)
-
-[http://www.gnu.org/licenses/gcc-exception-3.1.html]() ?????
+[http://www.gnu.org/licenses/gcc-exception-3.1.html]()
 
 <h3 id="libxml2">libxml2</h3>
 
