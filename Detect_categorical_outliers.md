@@ -4,11 +4,6 @@ Find events that contain unusual combinations of values. IT admins could look fo
 
 **Algorithm**: Probabilistic measures
 
-**Examples**
-* Detect Outliers in Mortgage Contract Data (showcase_categorical_outlier_detection? ml_toolkit_dataset=Mortgage Loans Data - New York)
-* Detect Outliers in Congressional Voting Records (showcase_categorical_outlier_detection? ml_toolkit_dataset=Congressional Voting Records)
-* Detect Outliers in Diabetes Patient Records (showcase_categorical_outlier_detection? ml_toolkit_dataset=Diabetic Data)
-* (showcase_predictive_analytics)
 **Input requirements**
 
     The fields, formats, number of events, etc. for those providing data via their own search.
