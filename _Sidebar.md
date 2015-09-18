@@ -2,7 +2,7 @@
 
 * [[Overview]]
 * [[Release notes]]
-* [[Third-party-software-credits]]
+* [[Third-party software credits|Third-party-software-credits]]
 
 **Getting started**
 
