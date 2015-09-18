@@ -12,9 +12,9 @@
 
 **Showcases**
 
-* [[Predict_numeric_fields]]
-* [[Predict_categorical_fields]]
-* [[Detect_numeric_outliers]]
-* [[Detect_categorical_outliers]]
-* [[Forecast_time_series]]
-* [[Cluster_events]]
+* [[Predict numeric fields]]
+* [[Predict categorical fields]]
+* [[Detect numeric outliers]]
+* [[Detect categorical outliers]]
+* [[Forecast time series]]
+* [[Cluster events]]
