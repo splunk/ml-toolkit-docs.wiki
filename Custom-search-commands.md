@@ -72,7 +72,9 @@ The summary command is used to retrieve relevant details about a fitted model. E
      | summary LogisticRegression
 
 ## Model Management
+
 Description.
+
      | listmodels
 
      | deletemodel <x> to delete one of them
