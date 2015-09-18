@@ -13,7 +13,9 @@ Predict the value of a numeric field using a weighted combination of the values 
 **Showcase examples**
 
 * Predict Median House Value
+
 * Predict Baseball Runs
+
 * Predict App Usage from Other Apps
 
 **Parameters**
@@ -34,6 +36,6 @@ Predict the value of a numeric field using a weighted combination of the values 
 
 **Data sets**
 
-    Link
+*
 
 <!--How showcase activities might be pipelined together to create complex analytics-->
