@@ -4,10 +4,6 @@ Predict likely future values given past values of a metric (numerical time serie
 
 **Algorithm**: State-space Method using Kalman Filter
 
-**Examples**
-* Forecast US Housing Construction (showcase_predictive_analytics? ml_toolkit_dataset=Monthly US Housing Starts Data)
-* Forecast Cow Milk Production (showcase_predictive_analytics?ml_toolkit_dataset=Cow Milk Production Data)
-* Forecast Chocolate Production (showcase_predictive_analytics? ml_toolkit_dataset=Chocolate Production Data)
 **Input requirements**
 
     The fields, formats, number of events, etc. for those providing data via their own search.
@@ -15,7 +11,9 @@ Predict likely future values given past values of a metric (numerical time serie
 **Showcase examples**
 
 * Forecast Cow Milk Production
+
 * Forecast Chocolate Production
+
 * Forecast Iron Production
 
 **Parameters**
