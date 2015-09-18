@@ -6,19 +6,15 @@ Predict the value of a numeric field using a weighted combination of the values 
 
 * Linear Regression
 
-**Examples**
-* Predict Median House Value (showcase_linear_regression?ml_toolkit_dataset=Housing) 
-* Predict Baseball Runs (showcase_linear_regression?ml_toolkit_dataset=Runs Scored) 
-* Predict App Usage from Other Apps (showcase_linear_regression?ml_toolkit_dataset=App Usage), (showcase_classification)
-
-
 **Input requirements**
 
     The fields, formats, number of events, etc. for those providing data via their own search.
 
 **Showcase examples**
 
-    Describe what the examples show
+* Predict Median House Value
+* Predict Baseball Runs
+* Predict App Usage from Other Apps
 
 **Parameters**
 
