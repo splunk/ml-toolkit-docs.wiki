@@ -2,10 +2,10 @@
 
 "ML-SPL" is a set of custom search commands to be bundled with the nascent "Machine Learning App" that implement classic machine learning/statistical learning tasks, including:
 
-* fit: Fitting an ML model from search results and saving it
-* apply: Applying a saved ML model to search results (e.g. make predictions)
-* summary: Summarize a saved ML model (e.g. coefficients, goodness-of-fit statistics, etc.)
-* scoring: an ML model on search results (various macros)
+* **fit**: Fitting an ML model from search results and saving it
+* **apply**: Applying a saved ML model to search results (e.g. make predictions)
+* **summary**: Summarize a saved ML model (e.g. coefficients, goodness-of-fit statistics, etc.)
+* Model Management: 
 
 For each of these tasks, the user (or model being referred to) specifies an "algo" that implements a specific machine learning algorithm or procedure (e.g. Linear Regression, Decision Trees, K-Means, etc.).
 
@@ -71,5 +71,8 @@ The summary command is used to retrieve relevant details about a fitted model. E
 
      | summary LogisticRegression
 
-## Scoring
-TBD.
+## Model Management
+Description.
+     | listmodels
+
+     | deletemodel <x> to delete one of them
