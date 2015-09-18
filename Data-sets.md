@@ -1,3 +1,3 @@
-# Data sets for Machine Learning Toolkit and Showcase
+# Data sets
 
 placeholder

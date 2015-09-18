@@ -1,4 +1,4 @@
-# Detect Numeric Outliers
+# Detect numeric outliers
 
 Find values that are far from previous values. IT admins could look for machines with unusually high resource utilization; security analysts could look for employees transfering unusually large amounts of data; and business analysts could identify big spenders.
 

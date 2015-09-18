@@ -1,4 +1,4 @@
-# Detect Categorical Outliers
+# Detect categorical outliers
 
 Find events that contain unusual combinations of values. IT admins could look for unusual machine configurations; security analysts could look for employees performing an atypical combination of activities; and business analysts could identify rare purchasing habits.
 
