@@ -4,6 +4,38 @@ Find values that are far from previous values. IT admins could look for machines
 
 **Algorithm**: Distribution statistics
 
-**Examples**
-* Detect Outliers in Server Response Time (showcase_outlier_detection? ml_toolkit_dataset=farequote.csv)
-* (showcase_categorical_outlier_detection)
+**Input requirements**
+
+    The fields, formats, number of events, etc. for those providing data via their own search.
+
+**Showcase examples**
+
+* Detect Outliers in Server Response Time
+
+* Detect Outliers in House Value (vs. Predicted Value)
+
+* Detect Outliers in Crime Rates
+
+* Detect Outliers in Predicted Runs Scored
+
+**Parameters**
+
+    Describe what the parameters mean and what valid values are
+
+**Panels**
+
+    Describe what the resulting panels show and how to interpret them (e.g., coefficients in linear regression are the learned model, itself)
+
+**Use cases**
+
+    Describe the use cases that each panel could be used for (e.g., coefficients in lin reg give a sense of the relative importance of the fields in making predictions)
+
+**Exit points**
+
+    Describe the exit points of the showcase (e.g., Train Model in Search) and what they do
+
+**Data sets**
+
+*
+
+<!--How showcase activities might be pipelined together to create complex analytics-->
