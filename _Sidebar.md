@@ -12,7 +12,9 @@
 
 **Showcases**
 
-* [[Predict numeric fields]]
+* [[predict-numeric-fields]]
+* [[Predict_numeric_fields]]
+
 * [[Predict categorical fields]]
 * [[Detect numeric outliers]]
 * [[Detect categorical outliers]]
