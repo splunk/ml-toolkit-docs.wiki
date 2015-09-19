@@ -6,9 +6,17 @@ The Forecast Time Series showcase  is specifically for timeseries data to predic
 * State-space method using Kalman filter
 
 ###Showcase examples
-* Forecast Cow Milk Production
-* Forecast Chocolate Production
-* Forecast Iron Production
+**Forecast Cow Milk Production**
+
+This example contains milk production statistics between 1970 and 1983. We also see a yearly cycle, with more milk produced in the spring and falling off rapidly into the winter, with an increase in year-to-year production. The showcase demonstrates the predicted milk production in that same period.
+
+**Forecast Chocolate Production**
+
+This example contains quarterly data for chocolate production starting from 1971. This data appears to follow a regular yearly pattern, with production increasing from year to year. The showcase demonstrates the predicted production against the actual production over that period.
+
+**Forecast Iron Production**
+
+This example contains monthly basic iron production in Australia starting from 1970. Although the data doesn't have a clear seasonal pattern, the short-term prediction at the end is not bad. The showcase demonstrates how the algorithm works under no clear seasonal patterns in the data.
 
 ###Panels
 * **Prediction**: Shows a graph with the actual value, the predicted value, and the uncertainty of the prediction over time.
