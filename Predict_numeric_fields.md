@@ -2,17 +2,15 @@
 
 The Predict Numeric Fields showcase performs a prediction on numeric values, using an algorithm commonly called Linear Regression, which fits a line to the data. Such models are useful for determining to what extent certain peripheral factors contribute to a particular metric result. Once the regression model is computed, you can use these peripheral values to make a prediction on the metric result.
 
-**Algorithm**
-
+###Algorithm
 * Linear Regression
 
-**Showcase examples**
+###Showcase examples
+* Predict Median House Value
+* Predict Baseball Runs
+* Predict App Usage from Other Apps
 
-* Predict Median House Value (using the Housing dataset)
-* Predict Baseball Runs (using the Runs Scored dataset)
-* Predict App Usage from Other Apps (using the App Usage dataset)
-
-**Panels** 
+###Panels
 * **Dataset Prevew**: Displays the raw data.
 * **Actual vs. Predicted Scatter Plot**: Shows the predicted values against the raw actual values for the field chosen to predict, as well as the line showing the "perfect" result, which generally isn't attainable.
 * **Residuals Histogram**: A histogram of the difference between the actual values and the predicted values. In a perfect world all the residuals would be zero. In reality, the residuals probably end on a bell curve that is ideally tight around zero.
@@ -22,28 +20,28 @@ The Predict Numeric Fields showcase performs a prediction on numeric values, usi
 * **Actual vs Predicted Overlay**: Shows the actual values against the predicted values, in sequence.
 * **Residuals**: Shows the residual values, in sequence.
 
-**Data sets**
+##Data sets
 
-Housing
+**Housing**
 
     | inputlookup housing.csv
 
 * Observable: "MEDV"
 * Prediction features: LSTAT, RM, PTRATIO, CHAS, CRIM
 
-Runs Scored
+**Runs Scored**
 
     | inputlookup Batting.csv | where yearID >= 2000 | stats sum(R) as R, sum(AB) as AB, sum(H) as H, sum(2B) as doubles, sum(3B) as triples, sum(HR) as HR, sum(SB) as SB, sum(CS) as CS, sum(BB) as BB, sum(IBB) as IBB, sum(HBP) as HBP, sum(GIDP) as GIDP, sum(SH) as SH, sum(SF) as SF by teamID, yearID, lgID | eval singles=H-doubles - triples - HR, outs=AB-H
 
 * Observable: R
 * Prediction features: singles, doubles, triples, HR, SB, CS, BB, IBB, HBP, GIDP, SH, SF and outs
 
-Cars
+**Cars**
 
 * Observable: acceleration
 * Prediction features: mpg, cylinders, displacement, horsepower, and weight
 
-Apps
+**Apps**
 
     | inputlookup Apps.csv
 
