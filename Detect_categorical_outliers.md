@@ -17,4 +17,22 @@ The Categorical Outlier Detection showcase, like Numeric Outlier Detection, find
 * **Raw Data and Outlier status**: Shows a list of all the events, with outliers marked in a darker color. 
 * **Raw Search Query**: Shows the query used to make this computation.
 
-###Data sets
+### Datasets
+
+**Mortgage Loans Data - New York**
+
+    | inputlookup mortgage_loan_ny.csv
+
+* Select all fields.
+
+**Congressional Voting Records**
+
+    | inputlookup vote.csv
+
+* Select all fields.
+
+**Diabetes**
+
+    | inputlookup diabetic_showcase.csv | fields num_lab_procedures num_medications num_procedures number_diagnoses number_inpatient number_outpatient number_emergency
+
+* Select all fields.
