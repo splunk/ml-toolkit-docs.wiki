@@ -8,7 +8,9 @@ The Predict Numeric Fields showcase performs a prediction on numeric values, usi
 ###Showcase examples
 **Predict Median House Value**
 
-In this example, given 1993 Boston housing data, we model the value of a house in relation to factors such as crime rate, neighborhood zoning, pollution, age of the housing unit, number of rooms, tax rate, and school situation. The abrevations in the data set are:
+In this example, given 1993 Boston housing data, we model the value of a house in relation to factors such as crime rate, neighborhood zoning, pollution, age of the housing unit, number of rooms, tax rate, and school situation. 
+
+The abrevations in the data set are:
 * CRIM: The per capita crime rate by town.
 * ZN: The proportion of residential land zoned for lots over 25,000 square feet. 
 * INDUS: The proportion of non-retail business acres per town.
@@ -25,7 +27,6 @@ In this example, given 1993 Boston housing data, we model the value of a house i
 
 The Fit Model Parameter Summary pane shows the correlation between certain factors and the median home value in a neighborhood. Some positive affects are the location (whether near the Charles River), the number of rooms in the house, and the pupil to teacher ratio. Housing prices decline with the status of the population.
 
-
 **Predict Baseball Runs**
 
 This example contains hitting statistics for each player per season over roughly 150 years of professional baseball, though the showcase uses only data since 2000. These baseball statistics are commonly known: runs, hits, doubles, triples, home runs, steals, caught stealing, grounded into double plays, sacrifice hits (a.k.a. bunts), sacrifice flies, and other outs.
@@ -37,6 +38,8 @@ Looking at the Fit Model Parameter Summary, where the regression coefficients ar
 * The stolen base and caught stealing coefficients imply that one needs to steal bases at a 68% rate to break even in runs scored.
 
 **Predict App Usage from Other Apps**
+
+This example contains a dataset of app usage for a particular company. Remote logins would seem to affected by the use of these apps, so we run a linear regression of RemoteAccess against all other app usage. The results show that the Webmail and CRM apps coincide with remote logins, while the HR App has a negative affect on logins.
 
 ###Panels
 * **Dataset Prevew**: Displays the raw data.
