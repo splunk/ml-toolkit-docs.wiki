@@ -2,17 +2,15 @@
 
 The Machine Learning Toolkit and Showcase App contain several custom search commands that implement classic machine learning and statistical learning tasks, including:
 
-* **fit**: Fitting an ML model from search results and saving it
-* **apply**: Applying a saved ML model to search results (e.g. make predictions)
-* **summary**: Summarize a saved ML model (e.g. coefficients, goodness-of-fit statistics, etc.)
-* **listmodels**:
-* **deletemodel**: 
+* `fit`: Fit and apply a machine learning model to search results.
+* `apply`: Apply a machine learning model previously learned using the `fit` command.
+* `summary`: Return a summary of a machine learning model previous learned using the `fit` command.
+* `listmodels`: Return a list of machine learning models learned using the `fit` command.
+* `deletemodel`: Deletes a machine learning model learned using the `fit` command.
 
 For each of these tasks, the user (or model being referred to) specifies an "algo" that implements a specific machine learning algorithm or procedure (e.g. Linear Regression, Decision Trees, K-Means, etc.).
 
 The interface between the "ML-SPL" search commands and these "algo" implementations is something we are tentatively calling the "ML-API", which is a Python interface class that vaguely resembles Scikit-Learn's Estimator class protocol.
-
-ML-SPL development is happening in Stash: https://git.splunk.com/projects/ML/repos/ml-spl/browse
 
 ## Fit
 The fit command is used to fit a model to training data. After fitting, it will output the result of applying the model to the training data.
@@ -72,10 +70,48 @@ The summary command is used to retrieve relevant details about a fitted model. E
 
      | summary LogisticRegression
 
-## Model Management
+ 
+##listmodels
 
-Description.
+The `listmodels` command returns a list of machine learning models learned using the `fit` command. For each model, it displays the algorithm and arguments given when fit was invoked. Models may be deleted with the `\\`.
 
-     | listmodels
+####Syntax
 
-     | deletemodel <x> to delete one of them
+    listmodels
+
+Syntax	Description
+term	variable
+term	literal keyword
+()	logical group
+()?	optional group
+()+	one or more group
+()*	zero or more group
+|	or
+
+####Examples
+
+List all models:
+
+    | listmodels
+
+ 
+##deletemodel
+The `deletemodel` command can be used to delete a machine learning model learned using the `fit` command. You may get a list of all models using `listmodels`.
+
+####Syntax
+
+deletemodel model_name
+Syntax	Description
+term	variable
+term	literal keyword
+()	logical group
+()?	optional group
+()+	one or more group
+()*	zero or more group
+|	or
+
+####Examples
+
+Delete the errors_over_time model: 
+
+    | deletemodel errors_over_tim
