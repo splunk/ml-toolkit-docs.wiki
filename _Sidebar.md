@@ -6,7 +6,6 @@
 **Getting started**
 
 * [[Using the app]]
-* [[Data sets]]
 * [[Custom search commands]]
 
 **Showcases**
