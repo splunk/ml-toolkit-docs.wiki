@@ -1,3 +1,31 @@
-# Data sets
+# Datasets
 
-placeholder
+Apps.csv
+Batting.csv
+chocolate_showcase.csv
+churn.csv
+classificationDashboardDatasetPartition_.csv
+diabetes.csv
+diabetic_showcase.csv
+farequote.csv
+hostperf.csv
+housing.csv
+iris_ad.csv
+iris.csv
+iron.csv
+milk.csv
+mortgage_loan_ny.csv
+regression_parameters.csv
+regression_statistics.csv
+sklearn_cluster_blobs.csv
+sklearn_cluster_no_structure.csv
+sklearn_cluster_noisy_circles.csv
+sklearn_cluster_noisy_moons.csv
+test_data_observed_vs_predicted_regression_line.csv
+test_data.csv
+Threshold_Users_Dept_Normalized.csv
+training_data_observed_vs_predicted_regression_line.csv
+training_data.csv
+us_housing_starts.csv
+vote.csv
+
