@@ -13,14 +13,14 @@ The Predict Numeric Fields showcase performs a prediction on numeric values, usi
 * Predict App Usage from Other Apps (using the App Usage dataset)
 
 **Panels** 
-* **Dataset Prevew**: displays the raw data
-* **Actual vs. Predicted Scatter Plot**: shows the predicted values against the raw actual values for the field chosen to predict, as well as the line showing the "perfect" result - which generally isn't attainable
-* **Residuals Histogram**: a histogram of the difference between the actual values and the predicted values. In a perfect world all the residuals would be zero; in reality, the residuals will probably end on a bell curve that is ideally tight around zero.
-* **R2 Statistic**: explains how well the model explains the variability of the result. 100% means the model fits perfectly.
-* **Root Mean Squared Error**: explains the variability of the result, essentially the standard deviation of the residual
-* **Fit Model Parameter Summary**: the coefficients associated with each variable in the regression model. A relatively high coefficient value shows a high association of that variable with the result. A negative value shows a negative correlation
-* **Actual vs Predicted Overlay**: shows the actual values against the predicted values in sequence
-* **Residuals**: shows the residual values in sequence
+* **Dataset Prevew**: Displays the raw data.
+* **Actual vs. Predicted Scatter Plot**: Shows the predicted values against the raw actual values for the field chosen to predict, as well as the line showing the "perfect" result, which generally isn't attainable.
+* **Residuals Histogram**: A histogram of the difference between the actual values and the predicted values. In a perfect world all the residuals would be zero. In reality, the residuals probably end on a bell curve that is ideally tight around zero.
+* **R2 Statistic**: Explains how well the model explains the variability of the result. 100% means the model fits perfectly.
+* **Root Mean Squared Error**: Explains the variability of the result, which is essentially the standard deviation of the residual.
+* **Fit Model Parameter Summary**: The coefficients associated with each variable in the regression model. A relatively high coefficient value shows a high association of that variable with the result. A negative value shows a negative correlation.
+* **Actual vs Predicted Overlay**: Shows the actual values against the predicted values, in sequence.
+* **Residuals**: Shows the residual values, in sequence.
 
 **Data sets**
 Housing
