@@ -1,6 +1,6 @@
 # Custom search commands 
 
-The Machine Learning Toolkit and Showcase App contain several custom search commands that implement classic machine learning and statistical learning tasks, including:
+The Machine Learning Toolkit and Showcase App contain several custom search commands that implement classic machine learning and statistical learning tasks:
 
 * `fit`: Fit and apply a machine learning model to search results.
 * `apply`: Apply a machine learning model that was learned using the `fit` command.
