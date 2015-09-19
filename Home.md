@@ -17,7 +17,7 @@ The Machine Learning Toolkit and Showcase App requires the following:
 
 ###Installation
 
-After you install the Python for Scientific Computing Add-on, download and install the Machine Learning Toolkit and Showcase App from [Splunkbase](https://splunkbase.splunk.com/).
+After you install the Python for Scientific Computing Add-on, download and install the Machine Learning Toolkit and Showcase App from [Splunkbase](https://splunkbase.splunk.com/app/2890/).
 
 ###For more information
 
