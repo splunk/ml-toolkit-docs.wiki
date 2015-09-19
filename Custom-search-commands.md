@@ -1,11 +1,12 @@
 # Custom search commands 
 
-"ML-SPL" is a set of custom search commands to be bundled with the nascent "Machine Learning App" that implement classic machine learning/statistical learning tasks, including:
+The Machine Learning Toolkit and Showcase App contain several custom search commands that implement classic machine learning and statistical learning tasks, including:
 
 * **fit**: Fitting an ML model from search results and saving it
 * **apply**: Applying a saved ML model to search results (e.g. make predictions)
 * **summary**: Summarize a saved ML model (e.g. coefficients, goodness-of-fit statistics, etc.)
-* Model Management: 
+* **listmodels**:
+* **deletemodel**: 
 
 For each of these tasks, the user (or model being referred to) specifies an "algo" that implements a specific machine learning algorithm or procedure (e.g. Linear Regression, Decision Trees, K-Means, etc.).
 
