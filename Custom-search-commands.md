@@ -59,34 +59,28 @@ The basic syntax is as given above. The model name must be provided; the algo is
 
     ... | tail 100 | apply iris as p | stats count by species p | xyseries species p count
 
-## Summary
-The summary command is used to retrieve relevant details about a fitted model. Each algo is free to return whatever data appropriate. For example, LinearRegression might return regression coefficients and feature importances. The summary command is a generating command; it should not be used in the middle of an SPL search string.
+ 
+##summary
 
-    | summary <modelname>
+Use the `summary` command to return a summary of a machine learning model that was previous learned using the `fit` command. The summary is algorithm specific. For example, the summary for the _LinearRegression_ algorithm is a list of coefficients. The summary for the _LogisticRegression_ algorithm is a list of coefficients for each class.
 
-**Examples**
+####Syntax
 
-     | summary LinearRegression
+    summary <model_name>
 
-     | summary LogisticRegression
+####Examples
 
+Inspect a previously learned _LinearRegression_ model to predict errors using `_time`:
+
+    | summary errors_over_time
  
 ##listmodels
 
-The `listmodels` command returns a list of machine learning models learned using the `fit` command. For each model, it displays the algorithm and arguments given when fit was invoked. Models may be deleted with the `\\`.
+Use the `listmodels` command to return a list of machine learning models that were learned using the `fit` command. The algorithm and arguments given when `fit` was invoked are displayed for each model. Models may be deleted with `\\`.
 
 ####Syntax
 
     listmodels
-
-Syntax	Description
-term	variable
-term	literal keyword
-()	logical group
-()?	optional group
-()+	one or more group
-()*	zero or more group
-|	or
 
 ####Examples
 
@@ -102,22 +96,6 @@ Use the `deletemodel` command to delete a machine learning model learned using t
 ####Syntax
 
     deletemodel <model_name>
-
-> Syntax	Description
-
-> term	variable
-
-> term	literal keyword
-
-> ()	logical group
-
-> ()?	optional group
-
-> ()+	one or more group
-
-> ()*	zero or more group
-
-> |	or
 
 ####Examples
 
