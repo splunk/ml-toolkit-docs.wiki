@@ -96,22 +96,31 @@ List all models:
 
  
 ##deletemodel
-The `deletemodel` command can be used to delete a machine learning model learned using the `fit` command. You may get a list of all models using `listmodels`.
+
+Use the `deletemodel` command to delete a machine learning model learned using the `fit` command. To get a list of all models, use `listmodels`.
 
 ####Syntax
 
-deletemodel model_name
-Syntax	Description
-term	variable
-term	literal keyword
-()	logical group
-()?	optional group
-()+	one or more group
-()*	zero or more group
-|	or
+    deletemodel <model_name>
+
+> Syntax	Description
+
+> term	variable
+
+> term	literal keyword
+
+> ()	logical group
+
+> ()?	optional group
+
+> ()+	one or more group
+
+> ()*	zero or more group
+
+> |	or
 
 ####Examples
 
 Delete the errors_over_time model: 
 
-    | deletemodel errors_over_tim
+    | deletemodel errors_over_time
