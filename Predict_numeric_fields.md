@@ -23,27 +23,34 @@ The Predict Numeric Fields showcase performs a prediction on numeric values, usi
 * **Residuals**: Shows the residual values, in sequence.
 
 **Data sets**
+
 Housing
+
     | inputlookup housing.csv
-Observable: "MEDV"
-Prediction features: LSTAT, RM, PTRATIO, CHAS, CRIM
+
+* Observable: "MEDV"
+* Prediction features: LSTAT, RM, PTRATIO, CHAS, CRIM
 
 Runs Scored
+
     | inputlookup Batting.csv | where yearID >= 2000 | stats sum(R) as R, sum(AB) as AB, sum(H) as H, sum(2B) as doubles, sum(3B) as triples, sum(HR) as HR, sum(SB) as SB, sum(CS) as CS, sum(BB) as BB, sum(IBB) as IBB, sum(HBP) as HBP, sum(GIDP) as GIDP, sum(SH) as SH, sum(SF) as SF by teamID, yearID, lgID | eval singles=H-doubles - triples - HR, outs=AB-H
-observable is R
-prediction features are singles, doubles, triples, HR, SB, CS, BB, IBB, HBP, GIDP, SH, SF and outs
+
+* Observable: R
+* Prediction features: singles, doubles, triples, HR, SB, CS, BB, IBB, HBP, GIDP, SH, SF and outs
 
 Cars
 
-observable is acceleration
-prediction features are mpg, cylinders, displacement, horsepower, and weight
+* Observable: acceleration
+* Prediction features: mpg, cylinders, displacement, horsepower, and weight
 
 Apps
+
     | inputlookup Apps.csv
 
-Observable: RemoteAccess
-Prediction features: CRM, HR1(View Only), Webmail, CloudDrive
-Find correlations and outliers in app usage. I.e. Analyze RemoteAccess as a function of all other apps (regularity), or RecruitingApp (find outlier)
+* Observable: RemoteAccess
+* Prediction features: CRM, HR1(View Only), Webmail, CloudDrive
+
+Use this dataset to find correlations and outliers in app usage. For example, analyze RemoteAccess as a function of all other apps (regularity), or RecruitingApp (find outlier).
 
 <!--
 **Input requirements**
