@@ -11,11 +11,8 @@ The Machine Learning Toolkit and Showcase App requires the following:
 * The Python for Scientific Computing Add-on. Download the appropriate version for your Splunk deployment here:
 
    * [Mac](https://splunkbase.splunk.com/app/2881/)
-
    * [Linux 64-bit](https://splunkbase.splunk.com/app/2882/)
-
    * [Linux 32-bit](https://splunkbase.splunk.com/app/2884/)
-
    * [Windows 64-bit](https://splunkbase.splunk.com/app/2883/)
 
 ###Installation
