@@ -1,30 +1,58 @@
-# Predict numeric fields
+# Predict Numeric Fields
 
-Predict the value of a numeric field using a weighted combination of the values of other fields in that event. A common use of these predictions is to identify anomalies: predictions that differ significantly from the actual value may be considered anomalous. IT admins could predict the values of sensors that were malfunctioning; security analysts could predict how much data a user is likely to transfer and flag unusually high prediction errors; and business analysts could predict the likely spending habits of customers.
+The Predict Numeric Fields showcase performs a prediction on numeric values, using an algorithm commonly called Linear Regression, which fits a line to the data. Such models are useful for determining to what extent certain peripheral factors contribute to a particular metric result. Once the regression model is computed, you can use these peripheral values to make a prediction on the metric result.
 
 **Algorithm**
 
 * Linear Regression
 
-**Input requirements**
-
-    The fields, formats, number of events, etc. for those providing data via their own search.
-
 **Showcase examples**
 
-* Predict Median House Value
+* Predict Median House Value (using the Housing dataset)
+* Predict Baseball Runs (using the Runs Scored dataset)
+* Predict App Usage from Other Apps (using the App Usage dataset)
 
-* Predict Baseball Runs
+**Panels** 
+* **Dataset Prevew**: displays the raw data
+* **Actual vs. Predicted Scatter Plot**: shows the predicted values against the raw actual values for the field chosen to predict, as well as the line showing the "perfect" result - which generally isn't attainable
+* **Residuals Histogram**: a histogram of the difference between the actual values and the predicted values. In a perfect world all the residuals would be zero; in reality, the residuals will probably end on a bell curve that is ideally tight around zero.
+* **R2 Statistic**: explains how well the model explains the variability of the result. 100% means the model fits perfectly.
+* **Root Mean Squared Error**: explains the variability of the result, essentially the standard deviation of the residual
+* **Fit Model Parameter Summary**: the coefficients associated with each variable in the regression model. A relatively high coefficient value shows a high association of that variable with the result. A negative value shows a negative correlation
+* **Actual vs Predicted Overlay**: shows the actual values against the predicted values in sequence
+* **Residuals**: shows the residual values in sequence
 
-* Predict App Usage from Other Apps
+**Data sets**
+Housing
+    | inputlookup housing.csv
+Observable: "MEDV"
+Prediction features: LSTAT, RM, PTRATIO, CHAS, CRIM
+
+Runs Scored
+    | inputlookup Batting.csv | where yearID >= 2000 | stats sum(R) as R, sum(AB) as AB, sum(H) as H, sum(2B) as doubles, sum(3B) as triples, sum(HR) as HR, sum(SB) as SB, sum(CS) as CS, sum(BB) as BB, sum(IBB) as IBB, sum(HBP) as HBP, sum(GIDP) as GIDP, sum(SH) as SH, sum(SF) as SF by teamID, yearID, lgID | eval singles=H-doubles - triples - HR, outs=AB-H
+observable is R
+prediction features are singles, doubles, triples, HR, SB, CS, BB, IBB, HBP, GIDP, SH, SF and outs
+
+Cars
+
+observable is acceleration
+prediction features are mpg, cylinders, displacement, horsepower, and weight
+
+Apps
+    | inputlookup Apps.csv
+
+Observable: RemoteAccess
+Prediction features: CRM, HR1(View Only), Webmail, CloudDrive
+Find correlations and outliers in app usage. I.e. Analyze RemoteAccess as a function of all other apps (regularity), or RecruitingApp (find outlier)
+
+<!--
+**Input requirements**
+
+    [The fields, formats, number of events, etc. for those providing data via their own search.]
 
 **Parameters**
 
     Describe what the parameters mean and what valid values are
-
-**Panels**
-
-    Describe what the resulting panels show and how to interpret them (e.g., coefficients in linear regression are the learned model, itself)
 
 **Use cases**
 
@@ -34,8 +62,7 @@ Predict the value of a numeric field using a weighted combination of the values 
 
     Describe the exit points of the showcase (e.g., Train Model in Search) and what they do
 
-**Data sets**
+**Complex analysis**
 
-*
-
-<!--How showcase activities might be pipelined together to create complex analytics-->
+How showcase activities might be pipelined together to create complex analytics
+-->
