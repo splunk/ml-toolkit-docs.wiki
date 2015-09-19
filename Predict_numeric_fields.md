@@ -20,7 +20,7 @@ The Predict Numeric Fields showcase performs a prediction on numeric values, usi
 * **Actual vs Predicted Overlay**: Shows the actual values against the predicted values, in sequence.
 * **Residuals**: Shows the residual values, in sequence.
 
-##Data sets
+##Datasets
 
 **Housing**
 
@@ -43,12 +43,12 @@ The Predict Numeric Fields showcase performs a prediction on numeric values, usi
 
 **Apps**
 
+Find correlations and outliers in app usage. For example, analyze RemoteAccess as a function of all other apps (regularity), or RecruitingApp (find outlier).
+
     | inputlookup Apps.csv
 
 * Observable: RemoteAccess
 * Prediction features: CRM, HR1(View Only), Webmail, CloudDrive
-
-Use this dataset to find correlations and outliers in app usage. For example, analyze RemoteAccess as a function of all other apps (regularity), or RecruitingApp (find outlier).
 
 <!--
 **Input requirements**
