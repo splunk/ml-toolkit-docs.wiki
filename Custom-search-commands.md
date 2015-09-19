@@ -3,49 +3,46 @@
 The Machine Learning Toolkit and Showcase App contain several custom search commands that implement classic machine learning and statistical learning tasks, including:
 
 * `fit`: Fit and apply a machine learning model to search results.
-* `apply`: Apply a machine learning model previously learned using the `fit` command.
-* `summary`: Return a summary of a machine learning model previous learned using the `fit` command.
-* `listmodels`: Return a list of machine learning models learned using the `fit` command.
-* `deletemodel`: Deletes a machine learning model learned using the `fit` command.
+* `apply`: Apply a machine learning model that was learned using the `fit` command.
+* `summary`: Return a summary of a machine learning model that was learned using the `fit` command.
+* `listmodels`: Return a list of machine learning models that were learned using the `fit` command.
+* `deletemodel`: Deletes a machine learning model that was learned using the `fit` command.
 
-For each of these tasks, the user (or model being referred to) specifies an "algo" that implements a specific machine learning algorithm or procedure (e.g. Linear Regression, Decision Trees, K-Means, etc.).
+##fit
+Use the `fit` command to fit and apply a machine learning model to search results. 
+####Syntax
 
-The interface between the "ML-SPL" search commands and these "algo" implementations is something we are tentatively calling the "ML-API", which is a Python interface class that vaguely resembles Scikit-Learn's Estimator class protocol.
+    fit <algorithm> (<option_name>=<option_value>)* (<algorithm-arg>)+ (into <model_name>)? (as <output_field>)?
 
-## Fit
-The fit command is used to fit a model to training data. After fitting, it will output the result of applying the model to the training data.
+The first argument is the algorithm to use, and is required. The following algorithms are available by default: 
+*LinearRegression
+*LogisticRegression
+*SVM
+*PCA
+*KMeans
+*DBSCAN 
 
-    ... | fit <algo> [into <modelname>] [as <outputfield>] [by <splitfield>] [<arg> | <param>=<value>]* | ...
+All algorithms require a list of fields to use when learning a model. For classification and regression algorithms, the first field is the field to predict (i.e. response field) and subsequent fields are the fields to use when making predictions (i.e. explanatory fields). The response field may optionally be followed by the `from` keyword, which is discarded. For unsupervised learning algorithms, the fields are the fields to learn the model on (i.e. for clustering, which fields to cluster over). 
 
-The basic syntax is as given above. The algo name must be the first argument to the fit command. The into, as, and by keywords are all optional and may all be anywhere in the argument list.
+Use the `as` keyword to rename the field added to search results by the model. 
 
-Each algo may interpret args and params as they wish. For estimators (e.g. regressors like Linear Regression and classifiers like SVM), the typical syntax is:
+Use the `into` keyword to store the learned model in an artifact that can later be applied to new search results with the `apply` command. Not all algorithms support saved models. 
 
-    ... <field_to_predict> [~ | from] <explanatory_fields>+ ...
+Some algorithms support options that can be given as _name_=_value_ arguments. For example, _KMeans_ and _PCA_ both support a `k` option that specifies how many clusters or how many principal components to learn.
 
-The params are typically just reflected directly to the underlying scikit-learn estimator. For instance, "gamma" can be set as a parameter to SVM, and "l1_ratio" as a parameter to ElasticNet.
+####Examples
 
-The into keyword specifies a name for storing the model for later use by the apply command.
-The as keyword specifies the output field name to use for estimators. By default, estimators will use "predicted(<field>)".
+Fit a _LinearRegression_ model to predict `errors` using `_time`:
 
-The by keyword specifies a field to use to split input data for use as a conditional model. For instance, ...by server... would fit a separate model for each value of the field "server".
+    ... | fit LinearRegression errors from _time
 
-**Examples**
+Then, save it into a model named `errors_over_time`: 
 
-    ... | fit LinearRegression into housing MEDV from AGE CHAS CRIM NOX PTRATIO RM | table MEDV predicted(MEDV)
+    ... | fit LinearRegression errors from _time into errors_over_time
 
-    ... | fit LinearRegression MEDV from AGE CHAS CRIM NOX PTRATIO RM | table MEDV predicted(MEDV)
+Fit a _LogisticRegression_ model to predict a categorical response from numerical measurements:
 
-    ... | fit LinearRegression MEDV ~ AGE CHAS CRIM NOX PTRATIO RM | table MEDV predicted(MEDV)
-
-    ... | fit LinearRegression MEDV AGE CHAS CRIM NOX PTRATIO RM | table MEDV predicted(MEDV)
-
-    ... | fit LogisticRegression species as p from petal_length petal_width sepal_length sepal_width | stats count by species p | xyseries species p count
-
-    ... | fit PCA k=2 petal_length petal_width sepal_length sepal_width | table pca_components*
-
-    ... | fit SVM gamma=10 species from petal_length petal_width sepal_length sepal_width | stats count by species predicted(species)
-
+    ... | fit LogisticRegression species from petal_length petal_width sepal_length sepal_width
  
 ##apply
 Use the `apply` command to compute predictions for the current search results based on a model that was previously learned by the `fit` command. The `apply` command can be used on different search results than those used when fitting the model, but they should have an identical list of fields.
