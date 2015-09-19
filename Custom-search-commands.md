@@ -46,19 +46,25 @@ The by keyword specifies a field to use to split input data for use as a conditi
 
     ... | fit SVM gamma=10 species from petal_length petal_width sepal_length sepal_width | stats count by species predicted(species)
 
-## Apply
-The apply command is used to make predictions on new data using models created using the fit command on training data.
+ 
+##apply
+Use the `apply` command to compute predictions for the current search results based on a model that was previously learned by the `fit` command. The `apply` command can be used on different search results than those used when fitting the model, but they should have an identical list of fields.
 
-    ... | apply <modelname> [as <outputfield>] | ...
+Use the `as` keyword to rename the field added to search results by the model.
 
-The basic syntax is as given above. The model name must be provided; the algo is read from the model. apply will by default use whatever outputfield was used with fit.
+####Syntax
 
-**Examples**
+    apply <model_name> (as <output_field>)?
 
-    ... | head 100 | fit SVM into iris species from petal_length petal_width
+####Examples
 
-    ... | tail 100 | apply iris as p | stats count by species p | xyseries species p count
+Apply a previously learned _LinearRegression_ model to predict errors using `_time`: 
 
+    ... | apply errors_over_time
+
+Rename the output of the model: 
+
+    ... | apply errors_over_time as predicted_errors
  
 ##summary
 
