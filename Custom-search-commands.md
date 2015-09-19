@@ -29,11 +29,11 @@ Use the `as` keyword to rename the field added to search results by the model.
 
 Use the `into` keyword to store the learned model in an artifact that can later be applied to new search results with the `apply` command. Not all algorithms support saved models. 
 
-Some algorithms support options that can be given as _name_=_value_ arguments. For example, _KMeans_ and _PCA_ both support a `k` option that specifies how many clusters or how many principal components to learn.
+Some algorithms support options that can be given as _name_=_value_ arguments. For example, KMeans and PCA both support a `k` option that specifies how many clusters or how many principal components to learn.
 
 **Examples**
 
-Fit a _LinearRegression_ model to predict `errors` using `_time`:
+Fit a LinearRegression model to predict `errors` using `_time`:
 
     ... | fit LinearRegression errors from _time
 
@@ -41,7 +41,7 @@ Then, save it into a model named `errors_over_time`:
 
     ... | fit LinearRegression errors from _time into errors_over_time
 
-Fit a _LogisticRegression_ model to predict a categorical response from numerical measurements:
+Fit a LogisticRegression model to predict a categorical response from numerical measurements:
 
     ... | fit LogisticRegression species from petal_length petal_width sepal_length sepal_width
  
@@ -56,7 +56,7 @@ Use the `as` keyword to rename the field added to search results by the model.
 
 **Examples**
 
-Apply a learned _LinearRegression_ model to predict errors using `_time`: 
+Apply a learned LinearRegression model to predict errors using `_time`: 
 
     ... | apply errors_over_time
 
@@ -66,7 +66,7 @@ Rename the output of the model:
  
 ##summary
 
-Use the `summary` command to return a summary of a machine learning model that was learned using the `fit` command. The summary is algorithm specific. For example, the summary for the _LinearRegression_ algorithm is a list of coefficients. The summary for the _LogisticRegression_ algorithm is a list of coefficients for each class.
+Use the `summary` command to return a summary of a machine learning model that was learned using the `fit` command. The summary is algorithm specific. For example, the summary for the LinearRegression algorithm is a list of coefficients. The summary for the LogisticRegression algorithm is a list of coefficients for each class.
 
 **Syntax**
 
@@ -74,7 +74,7 @@ Use the `summary` command to return a summary of a machine learning model that w
 
 **Examples**
 
-Inspect a learned _LinearRegression_ model to predict errors using `_time`:
+Inspect a learned LinearRegression model to predict errors using `_time`:
 
     | summary errors_over_time
  
