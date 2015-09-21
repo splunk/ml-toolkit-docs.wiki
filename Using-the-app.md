@@ -20,7 +20,7 @@ See the showcase for details about each showcase example:
 
 ### Using your own data
 
-You can also use machine learning with your own data. In each showcase, you can perform lookups on your own datasets and apply the search commands provided by each showcase. Or, you can go directly to search to use the custom search commands included with this app. 
+You can use the Machine Learning Toolkit and Showcase App with your own data. In each showcase, you can perform lookups on your own datasets, then apply the search commands provided by each showcase. Or, go directly to the **Search** page to use the custom search commands included with this app. 
 
 For more about about the custom search commands included with the Machine Learning Toolkit and Showcase App, see [[Custom search commands]]. 
 
