@@ -21,12 +21,12 @@ After you install the Python for Scientific Computing Add-on, download and insta
 
 ###Preview Release
 
-- This is a preview/beta release i.e. the app is not ready for Production workloads and SLA's just yet.
-- You are limited to training on 50,000 events but can apply your models to unlimited events.
-- The app is currently designed to only run on a single search head (i.e. no Search Head Clustering support) and doesn't distribute the workload to indexers.
-- The future releases of the app may address some of the limitations above based on feedback we get from our partners & customers.
-- Partners & Customers can expect to see more analytics in the future releases of the app, and some of analytic capabilities to get rolled over to the Core Enterprise Product. 
+- This release of the Machine Learning Toolkit and Showcase App is a Preview/Beta release. The app is not yet ready for production workloads and SLAs.
+- You are limited to training on 50,000 events, but can apply your models to unlimited events.
+- The app is currently designed to only run on a single search head (i.e. no search head clustering support) and doesn't distribute the workload to indexers.
+- Future releases of the app might address some of the limitations above, based on feedback we receive from our partners and customers.
+- Partners and customers can expect to see more analytics in future releases of the app, and some of analytic capabilities to get rolled into Splunk Enterprise. 
 
 ###Support
 
-The ML Toolkit and Showcase App is being released as a Preview currently with [Community Support](http://answers.splunk.com/answers/ask.html?appid=2890).
+The Machine Learning Toolkit and Showcase App is being released as a Preview currently with [Community Support](http://answers.splunk.com/answers/ask.html?appid=2890).
