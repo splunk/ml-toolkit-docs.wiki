@@ -2,6 +2,7 @@
 
 * [[Release notes]]
 * [[Third-party software credits|Third-party-software-credits]]
+* [[Dataset credits|Dataset credits]]
 
 **Getting started**
 
