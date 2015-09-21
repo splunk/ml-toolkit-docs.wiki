@@ -49,10 +49,10 @@ This example contains a dataset of app usage for a particular company. Remote lo
 ###Panels
 * **Dataset Prevew**: Displays the raw data.
 * **Actual vs. Predicted Scatter Plot**: Shows the predicted values against the raw actual values for the field chosen to predict, as well as the line showing the "perfect" result, which generally isn't attainable.
-* **Residuals Histogram**: A histogram of the difference between the actual values and the predicted values. In a perfect world all the residuals would be zero. In reality, the residuals probably end on a bell curve that is ideally tight around zero.
+* **Residuals Histogram**: Displays a histogram of the difference between the actual values and the predicted values. In a perfect world all the residuals would be zero. In reality, the residuals probably end on a bell curve that is ideally tight around zero.
 * **R2 Statistic**: Explains how well the model explains the variability of the result. 100% means the model fits perfectly.
 * **Root Mean Squared Error**: Explains the variability of the result, which is essentially the standard deviation of the residual.
-* **Fit Model Parameter Summary**: The coefficients associated with each variable in the regression model. A relatively high coefficient value shows a high association of that variable with the result. A negative value shows a negative correlation.
+* **Fit Model Parameter Summary**: Displays the coefficients associated with each variable in the regression model. A relatively high coefficient value shows a high association of that variable with the result. A negative value shows a negative correlation.
 * **Actual vs Predicted Overlay**: Shows the actual values against the predicted values, in sequence.
 * **Residuals**: Shows the residual values, in sequence.
 
