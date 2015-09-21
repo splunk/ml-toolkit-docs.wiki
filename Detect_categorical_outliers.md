@@ -11,7 +11,7 @@ The Categorical Outlier Detection showcase, like Numeric Outlier Detection, find
 
 This example contains loan interest-rate data for New York State between 1978 and 2012, analyzing all the data to find anomalies. The algorithm flags two loans that have especially high effective and contract interest rates compared to the others in the set.
 
-**Mortgage loans dataset**
+**Mortgage loans for New York dataset**
 
     | inputlookup mortgage_loan_ny.csv
 
