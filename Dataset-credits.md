@@ -6,7 +6,7 @@ The Machine Learning Toolkit and Showcase app contains datasets that were provid
 
 [http://seanlahman.com/baseball-archive/statistics/](http://seanlahman.com/baseball-archive/statistics/)
 
-Provided under the [Creative Commons]([http://creativecommons.org/licenses/by-sa/3.0/) license
+Provided under the [Creative Commons](http://creativecommons.org/licenses/by-sa/3.0/) license
 
 ###Chocolate production
 
