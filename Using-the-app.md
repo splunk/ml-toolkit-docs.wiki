@@ -6,7 +6,8 @@ The Machine Learning Toolkit and Showcase app provides a number of showcases for
 
 Each showcase contains end-to-end examples using sample datasets. To explore the examples:
 * From the **Overview** page, click an example.
-* From a showcase page, select the dataset that corresponds to the example from the first dropdown list.
+* From a showcase page, select a sample dataset from the first dropdown list.
+The showcase options are then populated with options that correspond to the showcase example. 
 
 See the showcase for details about each showcase example: 
 
