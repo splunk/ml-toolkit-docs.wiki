@@ -54,7 +54,7 @@ Look for outliers in variable “B” and "CRIM".
 
 This example runs Outlier Detection on the difference between the predicted number of runs and the actual number of runs, to identify teams that over or under performed their run prediction. The team that overperformed the prediction was the 2013 Cardinals (coincidentally, or not, the National League champions) and the 2005 Arizona Diamondbacks. The difference could be due to superior managing, clutch hitting, or pure luck.
 
-**Runs scored dataset**
+**Baseball statistics dataset**
 
 Outliers on the result of the LR query, which regresses R (runs) against other offensive values. 
 
