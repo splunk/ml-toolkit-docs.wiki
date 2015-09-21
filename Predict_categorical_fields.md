@@ -30,11 +30,6 @@ Predicts whether a patient has diabetes based on the following indicators: numbe
 
 ### Datasets
 
-**Housing**
-
-* Observable: "CHAS"
-* Features: everything else. 
-
 **Iris**
 
     | inputlookup iris.csv
