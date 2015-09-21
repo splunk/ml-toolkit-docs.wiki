@@ -32,13 +32,14 @@ The Fit Model Parameter Summary pane shows the correlation between certain facto
 ####Predict Baseball Runs
 **Baseball statistics dataset**
 
-This example contains hitting statistics for each player per season over roughly 150 years of professional baseball, though the showcase uses only data since 2000. These baseball statistics are commonly known: runs, hits, doubles, triples, home runs, steals, caught stealing, grounded into double plays, sacrifice hits (a.k.a. bunts), sacrifice flies, and other outs.
+This example contains hitting statistics for each player per season over roughly 150 years of professional baseball, though the showcase uses only data since 2000. These baseball statistics are commonly known: runs (R), hits (H), doubles, triples, home runs, steals (SB), caught stealing (CS), grounded into double plays (GIDP), sacrifice hits (SH, or _bunts_), sacrifice flies (SF), walks (BB, or _bases on balls_), intentional walks (IBB), and other outs.
 
 The data is first summed to compile these statistics for each team in a given year. We then determine how much second order statistics (like singles, doubles, triples, home runs (HR), outs, double plays (GIDP), bunts (SH), sacrifice flies (SF)) factor into creating the primary statistic (runs scored (R)). The result is a formula that says to what extent individual statistics tend to contribute to runs scored, and can be used to estimate a player's individual offensive contribution in runs.
 
 Looking at the Fit Model Parameter Summary, where the regression coefficients are located, we see some interesting results, such as:
-* Bunting (denoted as SH) is on average has a negative impact on runs scored.
+* Bunting (denoted as SH) on average has a negative impact on runs scored.
 * The stolen base and caught stealing coefficients imply that one needs to steal bases at a 68% rate to break even in runs scored.
+* Intentional walks appear to have a negative impact on runs scored.
 
 ####Predict App Usage from Other Apps
 **Apps dataset**
