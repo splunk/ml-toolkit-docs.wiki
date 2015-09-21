@@ -1,9 +1,31 @@
 # Using the app
 
-PLACEHOLDER TEXT: 
-> Click on the showcases or examples to explore the kinds of analytics this app enables. Each showcase includes both end-to-end examples with datasets we have provided, as well as the ability to apply the showcases to your own data. You can inspect the showcase panels and other code to see how each one works and then create custom dashboards to suit your needs. Everything you see was implemented on the Splunk platform using public interfaces, so you can bring similar functionality to your own organization's Splunk instance; there's nothing hidden up our sleeves.
+The Machine Learning Toolkit and Showcase app provides a number of showcases for you to explore machine-learning concepts. Each showcase features an algorithm and demonstrates how it can be used to perform different types of analysis. Access each of the showcases in the app from the **Showcases** menu or from the **Overview** page. 
 
-In each showcase, you can click the **Show Source Code** button to display the XML and JavaScript source code that is associated with that particular showcase dashboard. 
+### Using the showcase examples 
+
+Each showcase contains end-to-end examples using sample datasets. To explore the examples:
+* From the **Overview** page, click an example.
+* From a showcase page, select the dataset that corresponds to the example from the first dropdown list.
+
+See the showcase for details about each showcase example: 
+
+* [[Predict Numeric Fields|Predict_numeric_fields]]
+* [[Predict Categorical Fields|Predict_categorical_fields]]
+* [[Detect Numeric Outliers|Detect_numeric_outliers]]
+* [[Detect Categorical Outliers|Detect_categorical_outliers]]
+* [[Forecast Time Series|Forecast_time_series]]
+* [[Cluster Events|Cluster_events]]
+
+### Using your own data
+
+You can also use machine learning with your own data. In each showcase, you can perform lookups on your own datasets and apply the search commands provided by each showcase. Or, you can go directly to search to use the custom search commands included with this app. 
+
+For more about about the custom search commands included with the Machine Learning Toolkit and Showcase App, see [[Custom search commands]]. 
+
+### Viewing source code
+
+You can inspect the showcase panels and other code to see how each one works and then create custom dashboards to suit your needs. In each showcase, click the **Show Source Code** button to display the XML and JavaScript source code that is associated with that particular showcase dashboard. 
 
 To view the source code for the entire app, see **$SPLUNK_HOME/etc/apps/Splunk_ML_Toolkit**:
 * **/appserver/static** and **/bin**: Contains the underlying code files (Python, JavaScript, CSS, and images).
