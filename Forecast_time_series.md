@@ -8,7 +8,7 @@ The Forecast Time Series showcase  is specifically for timeseries data to predic
 ###Showcase examples
 ####Forecast Cow Milk Production
 
-This example contains milk production statistics between 1970 and 1983. We also see a yearly cycle, with more milk produced in the spring and falling off rapidly into the winter, with an increase in year-to-year production. The showcase demonstrates the predicted milk production in that same period.
+This example contains milk production statistics between 1970 and 1983. We see a yearly cycle, with more milk produced in the spring and falling off rapidly into the winter, with an increase in year-to-year production. The showcase demonstrates the predicted milk production in that same period.
 
 **Milk production dataset**
 
