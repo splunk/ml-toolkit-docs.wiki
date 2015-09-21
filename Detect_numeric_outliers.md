@@ -11,7 +11,7 @@ The Detect Numeric Outliers showcase determines values that appear to be extraor
 
 This example uses the maximum response time for saving to disk over 10-minute increments. We find a few points well outside the normal pattern, indicating points in time where the saving to disk was especially difficult.
 
-**Server response-time dataset**
+**Server response time dataset**
 
     | inputlookup hostperf.csv | eval _time=strptime(_time, "%Y-%m-%dT%H:%M:%S.%3Q%z") | timechart span=10m max(rtmax) as responsetime | head 1000
 
