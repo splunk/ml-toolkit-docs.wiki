@@ -45,7 +45,7 @@ Looking at the Fit Model Parameter Summary, where the regression coefficients ar
 * Bunting (denoted as SH) is on average has a negative impact on runs scored.
 * The stolen base and caught stealing coefficients imply that one needs to steal bases at a 68% rate to break even in runs scored.
 
-**Runs scored dataset**
+**Baseball statistics dataset**
 
     | inputlookup Batting.csv | where yearID >= 2000 | stats sum(R) as R, sum(AB) as AB, sum(H) as H, sum(2B) as doubles, sum(3B) as triples, sum(HR) as HR, sum(SB) as SB, sum(CS) as CS, sum(BB) as BB, sum(IBB) as IBB, sum(HBP) as HBP, sum(GIDP) as GIDP, sum(SH) as SH, sum(SF) as SF by teamID, yearID, lgID | eval singles=H-doubles - triples - HR, outs=AB-H
 
