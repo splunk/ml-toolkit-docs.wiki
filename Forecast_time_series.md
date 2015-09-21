@@ -10,7 +10,7 @@ The Forecast Time Series showcase  is specifically for timeseries data to predic
 
 This example contains milk production statistics between 1970 and 1983. We also see a yearly cycle, with more milk produced in the spring and falling off rapidly into the winter, with an increase in year-to-year production. The showcase demonstrates the predicted milk production in that same period.
 
-**Cow Milk Production dataset**
+**Cow milk production dataset**
 
     | inputlookup milk.csv | timechart span=1mon values(milk_production) as milk_production 
 
@@ -22,7 +22,7 @@ This example contains milk production statistics between 1970 and 1983. We also 
 ####Forecast Chocolate Production
 This example contains quarterly data for chocolate production starting from 1971. This data appears to follow a regular yearly pattern, with production increasing from year to year. The showcase demonstrates the predicted production against the actual production over that period.
 
-**Chocolate Production dataset**
+**Chocolate production dataset**
 
     | inputlookup chocolate_showcase.csv | timechart span=1d values(chocolate_production) as chocolate_production | predict chocolate_production as prediction algorithm=LLP5 future_timespan=0 holdback=0
 
