@@ -16,7 +16,7 @@ Provided under the [Creative Commons]([http://creativecommons.org/licenses/by-sa
 
 Lichman, M. (2013). UCI Machine Learning Repository [http://archive.ics.uci.edu/ml](http://archive.ics.uci.edu/ml). Irvine, CA: University of California, School of Information and Computer Science.
 
-###Cluster events datasets
+###Cluster events
 
 [http://scikit-learn.org/stable/auto_examples/cluster/plot_cluster_comparison.html]( http://scikit-learn.org/stable/auto_examples/cluster/plot_cluster_comparison.html)
 
