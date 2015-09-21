@@ -8,6 +8,7 @@ The Predict Numeric Fields showcase performs a prediction on numeric values, usi
 ###Showcase examples
 
 ####Predict Median House Value
+**Housing dataset**
 
 In this example, given 1993 Boston housing data, we model the value of a house in relation to factors such as crime rate, neighborhood zoning, pollution, age of the housing unit, number of rooms, tax rate, and school situation. 
 
@@ -28,14 +29,8 @@ The abrevations in the data set are:
 
 The Fit Model Parameter Summary pane shows the correlation between certain factors and the median home value in a neighborhood. Some positive affects are the location (whether near the Charles River), the number of rooms in the house, and the pupil to teacher ratio. Housing prices decline with the status of the population.
 
-**Housing dataset**
-
-    | inputlookup housing.csv
-
-* Observable: "MEDV"
-* Prediction features: LSTAT, RM, PTRATIO, CHAS, CRIM
-
 ####Predict Baseball Runs
+**Baseball statistics dataset**
 
 This example contains hitting statistics for each player per season over roughly 150 years of professional baseball, though the showcase uses only data since 2000. These baseball statistics are commonly known: runs, hits, doubles, triples, home runs, steals, caught stealing, grounded into double plays, sacrifice hits (a.k.a. bunts), sacrifice flies, and other outs.
 
@@ -45,25 +40,10 @@ Looking at the Fit Model Parameter Summary, where the regression coefficients ar
 * Bunting (denoted as SH) is on average has a negative impact on runs scored.
 * The stolen base and caught stealing coefficients imply that one needs to steal bases at a 68% rate to break even in runs scored.
 
-**Baseball statistics dataset**
-
-    | inputlookup Batting.csv | where yearID >= 2000 | stats sum(R) as R, sum(AB) as AB, sum(H) as H, sum(2B) as doubles, sum(3B) as triples, sum(HR) as HR, sum(SB) as SB, sum(CS) as CS, sum(BB) as BB, sum(IBB) as IBB, sum(HBP) as HBP, sum(GIDP) as GIDP, sum(SH) as SH, sum(SF) as SF by teamID, yearID, lgID | eval singles=H-doubles - triples - HR, outs=AB-H
-
-* Observable: R
-* Prediction features: singles, doubles, triples, HR, SB, CS, BB, IBB, HBP, GIDP, SH, SF and outs
-
 ####Predict App Usage from Other Apps
-
-This example contains a dataset of app usage for a particular company. Remote logins would seem to affected by the use of these apps, so we run a linear regression of RemoteAccess against all other app usage. The results show that the Webmail and CRM apps coincide with remote logins, while the HR App has a negative affect on logins.
-
 **Apps dataset**
 
-Find correlations and outliers in app usage. For example, analyze RemoteAccess as a function of all other apps (regularity), or RecruitingApp (find outlier).
-
-    | inputlookup Apps.csv
-
-* Observable: RemoteAccess
-* Prediction features: CRM, HR1(View Only), Webmail, CloudDrive
+This example contains a dataset of app usage for a particular company. Remote logins would seem to affected by the use of these apps, so we run a linear regression of RemoteAccess against all other app usage. The results show that the Webmail and CRM apps coincide with remote logins, while the HR App has a negative affect on logins.
 
 ###Panels
 * **Dataset Prevew**: Displays the raw data.
