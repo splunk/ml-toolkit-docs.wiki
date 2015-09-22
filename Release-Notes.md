@@ -8,7 +8,7 @@
 ### Known issues
 * When you select a showcase example or sample dataset, wait for all of the searches to complete before selecting different options. Otherwise, unexpected results and an inconsistent data state might occur. 
 * On the **Forecast Time Series** showcase, the dashboard displays non-intuitive messages for invalid options. For better explanations of search commands, see [[Custom search commands]].
-* The **Forecast Time Series** showcase has known performance issues when the number of events in input data exceeds a few thousand. <!--The recommended limit is -->
+* The **Forecast Time Series** showcase has known performance issues when the number of events in input data exceeds a few thousand.
 * All showcase dashboards using the `fit` command have a limit of 50,000 input events.
 * `Nan` and `null` values do not behave as expected in some dashboards. We recommend that you avoid using such values in your own datasets. 
 * In the **Predict Numeric Fields** showcase, the **Actual vs Predicted Overlay** panel does not work correctly because Splunk is rounding values, and these rounded values will not match exactly with input data. 
