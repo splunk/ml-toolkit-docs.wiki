@@ -13,6 +13,6 @@
 * `Nan` and `null` values do not behave as expected in some dashboards. We recommend that you avoid using such values in your own datasets. 
 * In the **Predict Numeric Fields** showcase, the **Actual vs Predicted Overlay** panel does not work correctly because Splunk is rounding values, and these rounded values will not match exactly with input data. 
 * In certain rare cases, the dropdown lists in showcase dashboards do not work correctly. You can work around this issue by reloading the page if this problem occurs. 
-* If you upload your own .CSV dataset, or if your own dataset has the same `_time` field, plots in showcases such as **Detect Numeric Outliers** might look cluttered because for some charts, the x-axis uses `_time`.
+* When using your own data in certain showcases such as **Detect Numeric Outliers**, your data might look cluttered if your own data has a `_time` field because certain showcase charts use `_time` for the x-axis.
 * Opening multiple tabs from the **Overview** page simultaneously results in inconsistent behavior because most dashboards use the same default model name.
 * All charts are truncated to 1,000 records.
