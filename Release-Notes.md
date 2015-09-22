@@ -6,7 +6,7 @@
 * First release of the Machine Learning Toolkit and Showcase app. 
 
 ### Known issues
-* When you open a showcase example or sample dataset, wait for all of the searches to complete before selecting different options. Otherwise, unexpected results and an inconsistent data state might occur. 
+* When you open a showcase example with a sample dataset, wait for all of the searches to complete before selecting different options. Otherwise, unexpected results and an inconsistent data state might occur. 
 * All showcase dashboards using the `fit` command have a limit of 50,000 input events.
 * `Nan` and `null` values do not behave as expected in some dashboards. We recommend that you avoid using such values in your own datasets. 
 * When using your own data, such as your own .CSV, in certain showcases such as **Detect Numeric Outliers**, your data might look cluttered if the dataset has the same `_time` field or no `_time` field, because certain showcase charts use `_time` for the x-axis.
