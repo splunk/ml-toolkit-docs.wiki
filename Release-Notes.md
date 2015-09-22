@@ -9,7 +9,7 @@
 * When you open a showcase example with a sample dataset, wait for all of the searches to complete before selecting different options. Otherwise, unexpected results and an inconsistent data state might occur. 
 * All showcase dashboards using the `fit` command have a limit of 50,000 input events.
 * `Nan` and `null` values do not behave as expected in some dashboards. We recommend that you avoid using such values in your own datasets. 
-* When using custom datasets in certain showcases such as **Detect Numeric Outliers**, for example if you upload your own CSV, your data might appear cluttered. This issue occurs when your dataset has either the same `_time` field as the showcase or no `_time` field at all, because certain showcase charts use `_time` for the x-axis.
+* In certain showcases such as **Detect Numeric Outliers**, when uploading a custom CSV, your data might appear cluttered. This issue occurs when your dataset has the same `_time` field as the showcase or no `_time` field at all, because certain showcase charts use `_time` for the x-axis.
 * In the **Predict Numeric Fields** showcase, the **Actual vs Predicted Overlay** panel does not work correctly because Splunk is rounding values, and these rounded values will not match exactly with input data. 
 * In certain rare cases, the dropdown lists in showcase dashboards do not work correctly. If this issue occurs, you can work around this issue by reloading the page. 
 * Opening multiple tabs from the **Overview** page simultaneously results in inconsistent behavior because most dashboards use the same default model name.
