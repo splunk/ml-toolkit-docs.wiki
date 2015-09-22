@@ -6,7 +6,7 @@ The Machine Learning Toolkit and Showcase app contains some libraries that were 
 
 [http://continuum.io/](http://continuum.io/)
 
-Anaconda (included by miniconda-3.10.1)
+Anaconda
 
 Anaconda ("the Software Product") and accompanying documentation is licensed and not sold. The Software Product is protected by copyright laws and treaties, as well as laws and treaties related to other forms of intellectual property. Continuum Analytics Inc or its subsidiaries, affiliates, and suppliers (collectively "Continuum") own intellectual property rights in the Software Product. The Licensee's ("you" or "your") license to download, use, copy, or change the Software Product is subject to these rights and to all the terms and conditions of this End User License Agreement ("Agreement").
 
@@ -145,7 +145,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 <h3 id="libgfortran">libgfortran.so.1.0.0</h3>
 
-libgfortran.so.1.0.0 (included by miniconda)
+libgfortran.so.1.0.0
 
 [http://www.gnu.org/licenses/gcc-exception-3.1.html](http://www.gnu.org/licenses/gcc-exception-3.1.html)
 
