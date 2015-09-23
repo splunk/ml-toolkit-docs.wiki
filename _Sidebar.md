@@ -9,6 +9,7 @@
 
 * [[Using the app]]
 * [[Custom search commands]]
+* [[Algorithms]]
 
 **Showcases**
 
