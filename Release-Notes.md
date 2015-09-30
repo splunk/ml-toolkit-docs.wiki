@@ -1,6 +1,6 @@
 # Release notes
 
-## Version 1.0.0
+## Version 0.9
 
 ### What's new
 * First release of the Machine Learning Toolkit and Showcase app. 
