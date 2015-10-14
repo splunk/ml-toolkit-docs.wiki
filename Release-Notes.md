@@ -2,10 +2,10 @@
 
 ## Version 0.9
 
-### What's new
+#### What's new
 * First release of the Machine Learning Toolkit and Showcase app. 
 
-### Known issues
+#### Known issues
 * In Splunk Web, the left app nav bar shows an "Update" prompt on the ML Toolkit and Showcase app, even though you have the latest version (only one version has been released at this time). Ignore this prompt.
 * When you open a showcase example with a sample dataset, wait for all of the searches to complete before selecting different options. Otherwise, unexpected results and an inconsistent data state might occur. 
 * All showcase dashboards using the `fit` command have a limit of 50,000 input events.
