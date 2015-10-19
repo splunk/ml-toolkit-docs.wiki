@@ -1,6 +1,27 @@
 # Release notes
 
-## Version 0.9
+## Version 0.9.1
+#### What's new
+* Bug fixes. For details, see **Fixed issues** below.
+* The Chocolate production dataset was removed from the **Forecast Time Series** showcase.
+
+#### Known issues
+* In certain rare cases, the dropdown lists in showcase dashboards do not work correctly. If this issue occurs, try reloading the page. 
+* All showcase dashboards using the `fit` command have a limit of 50,000 input events.
+* In the **Predict Categorical Fields** showcase, the drilldown does not work correctly for **Precision**, **Recall**, or **Accuracy**. 
+* Training and testing is inconsistent between the **Predict Numeric Fields** and **Predict Categorical Fields** showcases.
+
+#### Fixed issues
+* When opening a showcase example with a sample dataset, selecting options before the example has finished loading causes unexpected results and an inconsistent data state. 
+* In the **Predict Numeric Fields** showcase, the drilldowns in the **Actual vs Predicted Overlay** panel do not work correctly for some datasets because Splunk is rounding values, and these rounded values will not match exactly with input data. 
+* In the **Predict Numeric Fields** showcase, an error is not flagged on large datasets.
+* In the **Forecast Time Series** showcase, the Forecast Cow Milk Production example does not work when the system time zone is set to UTC. 
+* Opening multiple tabs from the **Overview** page simultaneously results in inconsistent behavior because most dashboards use the same default model name.
+* The **Outliers** panel of the **Detect Numeric Outliers** showcase is blank for categorical fields.
+* The **Forecast Time Series** showcase now displays a loading animation on large datasets. 
+
+
+## Version 0.9.0
 
 #### What's new
 * First release of the Machine Learning Toolkit and Showcase app. 
@@ -11,7 +32,7 @@
 * All showcase dashboards using the `fit` command have a limit of 50,000 input events.
 * `Nan` and `null` values do not behave as expected in some dashboards. We recommend that you avoid using such values in your own datasets. 
 * In certain showcases such as **Detect Numeric Outliers**, when uploading a custom CSV, your data might appear cluttered. This issue occurs when your dataset has no `_time` field, because certain showcase charts use `_time` for the x-axis.
-* In the **Predict Numeric Fields** showcase, the **Actual vs Predicted Overlay** panel does not work correctly for some datasets because Splunk is rounding values, and these rounded values will not match exactly with input data. 
+* In the **Predict Numeric Fields** showcase, the drilldowns in the **Actual vs Predicted Overlay** panel do not work correctly for some datasets because Splunk is rounding values, and these rounded values will not match exactly with input data. 
 * In certain rare cases, the dropdown lists in showcase dashboards do not work correctly. If this issue occurs, you can work around this issue by reloading the page. 
 * Opening multiple tabs from the **Overview** page simultaneously results in inconsistent behavior because most dashboards use the same default model name.
 * All charts are truncated to 1,000 records.
