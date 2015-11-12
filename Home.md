@@ -14,7 +14,7 @@ The Machine Learning Toolkit and Showcase App requires the following:
    * [Linux 64-bit](https://splunkbase.splunk.com/app/2882/)
    * [Linux 32-bit](https://splunkbase.splunk.com/app/2884/)
    * [Windows 64-bit](https://splunkbase.splunk.com/app/2883/)
-* The [Microsoft Visual C++ 2008 Runtime](https://www.microsoft.com/en-us/download/details.aspx?id=15336) (Windows only)
+* The [Microsoft Visual C++ 2008 Runtime](https://www.microsoft.com/en-us/download/details.aspx?id=15336) (on Windows)
 
 ###Installation
 
