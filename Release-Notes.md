@@ -6,6 +6,7 @@
 * The Chocolate production dataset was removed from the **Forecast Time Series** showcase.
 
 #### Known issues
+* On Windows, Python for scientific computing requires the Microsoft Visual C++ 2008 runtime. Without it, you will see an error that the Python for Scientific Computing Add-on has not been installed.  
 * In certain rare cases, the dropdown lists in showcase dashboards do not work correctly. If this issue occurs, try reloading the page. 
 * All showcase dashboards using the `fit` command have a limit of 50,000 input events.
 * In the **Predict Categorical Fields** showcase, the drilldown does not work correctly for **Precision**, **Recall**, or **Accuracy**. 
