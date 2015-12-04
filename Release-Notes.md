@@ -1,5 +1,18 @@
 # Release notes
 
+## Version 0.9.2
+#### What's new
+* Classification statistics are now computed in the Splunk Search Processing Language (SPL) with a macro. Drilldown links from the **Predict Categorical Fields** showcase go to searches that use this macro.
+* The internal `_*` fields have been removed from dropdown lists, except the `_time` field.
+
+#### Known issues
+* When you upgrade the Machine Learning Toolkit and Showcase app, Splunk Enterprise might cache some JavaScript assets. If the app malfunctions after upgrading it, open *http://<your_search_head>/en-US/_bump*  in your browser and click **Bump version** to reload the assets.
+
+#### Fixed issues
+* Styling of print view has been improved for all dashboards.
+* Styling of the **Classification Results** table in the **Predict Categorical Fields** showcase has been improved.
+* Redundant x-axis labels have been removed.
+
 ## Version 0.9.1
 #### What's new
 * Bug fixes. For details, see **Fixed issues** below.
