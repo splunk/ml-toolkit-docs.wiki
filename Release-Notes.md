@@ -6,7 +6,24 @@
 * The internal `_*` fields have been removed from dropdown lists, except the `_time` field.
 
 #### Known issues
-* When you upgrade the Machine Learning Toolkit and Showcase app, Splunk Enterprise might cache some JavaScript assets. If the app malfunctions after upgrading it, open *http://<your_search_head>/en-US/_bump*  in your browser and click **Bump version** to reload the assets.
+* When you upgrade the Machine Learning Toolkit and Showcase app, Splunk Enterprise might cache some JavaScript assets. If the app malfunctions after upgrading it, open *http://\<your_search_head\>/en-US/_bump*  in your browser and click **Bump version** to reload the assets.
+
+* The Machine Learning Toolkit and Showcase app generates large knowledge bundles, which can use a lot of disk space and might cause replication issues. To work around this issue:
+
+  1. In a text editor, open **$SPLUNK_HOME/etc/apps/Splunk_SA_Scientific_Python_linux_x86_64/default/distsearch.conf**.
+  2. Find this line:
+        `noanaconda = apps[/\\]Splunk_SA_Scientific_Python[/\\]…`
+
+    Change it to:
+        `noanaconda = apps[/\\]Splunk_SA_Scientific_Python*[/\\]...`
+
+  3. Save the file.
+  4. Restart Splunk Enterprise.
+
+  Alternatively, if you don’t have access to the **distsearch.conf** file or don’t want to restart Splunk Enterprise, disable the Python for Scientific Computing app:
+
+  1. On the Splunk Enterprise home page, click the Manage Apps (gears) icon next to **Apps**.
+  2. In the apps list, find **Python for Scientific Computing**. On that line, click **Disable** in the **Status** column.
 
 #### Fixed issues
 * Styling of print view has been improved for all dashboards.
