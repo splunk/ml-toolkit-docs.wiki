@@ -12,11 +12,12 @@
 
   1. In a text editor, open **$SPLUNK_HOME/etc/apps/Splunk_SA_Scientific_Python_linux_x86_64/default/distsearch.conf**.
   2. Find this line:
-        `noanaconda = apps[/\\]Splunk_SA_Scientific_Python[/\\]…`
 
-    Change it to:
-        `noanaconda = apps[/\\]Splunk_SA_Scientific_Python*[/\\]...`
+        ```noanaconda = apps[/\\]Splunk_SA_Scientific_Python[/\\]…```
 
+     Change it to:
+
+        ```noanaconda = apps[/\\]Splunk_SA_Scientific_Python*[/\\]...```
   3. Save the file.
   4. Restart Splunk Enterprise.
 
