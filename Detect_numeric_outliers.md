@@ -1,5 +1,7 @@
 # Detect Numeric Outliers
 
+[[/images/showcase_outlier_detection.png|width=200px]] 
+
 The Detect Numeric Outliers showcase determines values that appear to be extraordinarily higher or lower than the rest of the data. Identified outliers are indicative of interesting, unusual, and possibly dangerous events. In this showcase, we are restricted to one numeric data field.
 
 ###Algorithm
