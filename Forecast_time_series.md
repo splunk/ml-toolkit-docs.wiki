@@ -1,5 +1,7 @@
 # Forecast Time Series
 
+[[/images/showcase_forecast.png|width=200px]] 
+
 The Forecast Time Series showcase  is specifically for timeseries data to predict the next value of a quasi-regular sequence of data. The result is both a predicted value and a measure of the uncertainty of that prediction.
 
 ###Algorithm
