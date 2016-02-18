@@ -1,5 +1,7 @@
 # Detect Categorical Outliers
 
+[[/images/showcase_categorical_outlier_detection.png|width=200px]] 
+
 The Categorical Outlier Detection showcase, like Numeric Outlier Detection, finds data that are indicative of interesting, unusual, and possibly dangerous events. This showcase differs from Numerical Outlier Detection in that Categorical Outlier Detection allows non-numeric (such as string identifiers and IP addresses) and multi-dimensional data. 
 
 ###Algorithm
