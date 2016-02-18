@@ -1,5 +1,7 @@
 # Cluster Events
 
+[[/images/showcase_clustering.png|width=200px]] 
+
 The Clustering showcase groups data into like classes. The classes aren't known in advance, but are intuited because the data tend to have similar qualities. On a graph, notice that some points are clustered together in one spot while other points are clustered together in another spot. The Clustering algorithm identifies those clustered points as belonging to the same group.
 
 ###Algorithms
