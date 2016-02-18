@@ -1,6 +1,8 @@
 # Predict Numeric Fields
 
-The Predict Numeric Fields showcase performs a prediction on numeric values, using an algorithm commonly called Linear Regression, which fits a line to the data. Such models are useful for determining to what extent certain peripheral factors contribute to a particular metric result. Once the regression model is computed, you can use these peripheral values to make a prediction on the metric result.
+[[/images/showcase_linear_regression.png|width=200px]] 
+
+Predict Numeric Fields showcase performs a prediction on numeric values, using an algorithm commonly called Linear Regression, which fits a line to the data. Such models are useful for determining to what extent certain peripheral factors contribute to a particular metric result. Once the regression model is computed, you can use these peripheral values to make a prediction on the metric result.
 
 ###Algorithm
 * Linear Regression
