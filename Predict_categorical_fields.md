@@ -1,5 +1,7 @@
 # Predict Categorical Fields
 
+[[/images/showcase_classification.png|width=200px]] 
+
 The Predict Categorical Fields showcase displays a type of learning commonly known as _classification_, using the Logistic Regression algorithm. A classification algorithm learns the tendency for a data to belong to one category or the other based on related data. 
 
 ###Algorithm
