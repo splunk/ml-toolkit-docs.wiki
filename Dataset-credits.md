@@ -2,6 +2,10 @@
 
 The Machine Learning Toolkit and Showcase app contains datasets that were provided by others. We want to thank and acknowledge the contributors for them.
 
+##Disclaimer
+
+This application may contain certain sample files and data sets, which are provided for your convenience only.  Such files and data sets contain information and data compiled by third parties, and Splunk makes no representation or warranty that the data contained in such files and data sets are true, accurate, complete or sanitized.  In using the data sets, you understand and agree that the data contained therein are subject to error and cannot be relied upon to perform the task you intend.  You understand and agree that your use of the data is at your sole risk.  The data sets are made available on an "as is" and "as available" basis without any warranties of any kind, whether express or implied, including without limitation implied warranties of merchantability, fitness for a particular purpose, and non-infringement.  In no event will Splunk assume any legal liability or responsibility for loss or damages arising from the sample data sets.
+
 ###Baseball statistics
 
 [http://seanlahman.com/baseball-archive/statistics/](http://seanlahman.com/baseball-archive/statistics/)
