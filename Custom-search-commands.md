@@ -170,6 +170,8 @@ Partition events into 7 groups, with the chosen group returned in a field called
 ## Configure the fit and apply commands
 You can configure the `fit` and `apply` commands by setting properties in the **mlspl.conf** configuration file (located under **$SPLUNK_HOME/etc/apps/Splunk_ML_Toolkit/default/**). You can specify default settings for all algorithms, or for individual algorithms.
 
+**Note** To avoid losing your changes to the configuration file when you upgrade the app, create a copy of the **mlspl.conf** file with only the modified stanzas and settings, then save it to **$SPLUNK_HOME/etc/apps/Splunk_ML_Toolkit/local/**. For details, see [How to copy and edit a configuration file](http://docs.splunk.com/Documentation/Splunk/latest/Admin/Howtoeditaconfigurationfile).
+
 |Setting | Default | Description|
 |--------|---------|------------|
 |`max_inputs`|50000|The maximum number of events an algorithm considers when fitting a model. If this limit is exceeded and `use_sampling` is true, the `fit` command downsamples its input using the Reservoir Sampling algorithm before fitting a model. If `use_sampling` is false and this limit is exceeded, the `fit` command throws an error.|
