@@ -8,8 +8,8 @@
 **Getting started**
 
 * [[Using the app]]
-* [[Showcase examples]]
-* [[The basic process of machine learning]]
+* [[Showcase examples|showcase_examples]]
+* [[The basic process of machine learning|basic_process]]
 * [[Custom search commands]]
 * [[Algorithms]]
 * [[Custom visualizations | modviz]]
