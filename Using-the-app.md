@@ -18,7 +18,7 @@ If you want to jump right in and explore, go to the **Showcase** page and open t
 
 When you click an example, the corresponding assistant is then populated with dataset options that correspond to the analytic.
 
-For more about each example, see [[Showcase examples]].
+For more about each example, see [[Showcase examples|showcase_examples]].
 
 ### About the assistants
 
