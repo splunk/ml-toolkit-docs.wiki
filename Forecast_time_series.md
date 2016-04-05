@@ -1,29 +1,50 @@
-# Forecast Time Series
+# Forecast Time Series assistant
 
-[[/images/showcase_forecast.png|width=200px]] 
+[[/images/showcase_forecast.png|width=200px]]
 
-The Forecast Time Series showcase  is specifically for timeseries data to predict the next value of a quasi-regular sequence of data. The result is both a predicted value and a measure of the uncertainty of that prediction.
+The Forecast Time Series assistant is specifically for time series data to predict the next value of a sequence of data. The result is both a predicted value and a measure of the uncertainty of that prediction.
 
-###Algorithm
+Forecasting is similar to prediction, however forecasting is attempting to tell the future, where prediction is used to validate test data that you already have currently.
+
+### Algorithm
 * State-space method using Kalman filter
 
-###Showcase examples
-####Forecast Cow Milk Production
-**Milk production dataset**
+### Workflow
 
-This example contains milk production statistics between 1970 and 1983. We see a yearly cycle, with more milk produced in the spring and falling off rapidly into the winter, with an increase in year-to-year production. The showcase demonstrates the predicted milk production in that same period.
+The basic steps for forecasting a time series are as follows:
 
-####Forecast Chocolate Production
-**Chocolate production dataset**
+1. Enter a search to retrieve your data, then click the search button to run it.
+1. Select the field you want to predict. This list of fields is populated by the search you just ran.
+1. Select a forecasting method. These algorithms consider subsets of features such as local level (an average of recent values), trend (a slope of line that fits through recent values), and seasonality (repeating patterns).
+1. Specify a value for the number of values to withhold, which indicates how many search results to use for validating the quality of the forecast. The larger the withholding, the less you have to train your model. 
+1. Specify a value for the number of values to forecast, which indicates how far beyond the data to try to predict. The size of the confidence interval is used to gauge how confident the algorithm is in its forecast.
+1. Select a value for the confidence interval, which is the percentage of the future data you expect to fall inside of the confidence envelope.
+1. Select a value for period, which indicates the period of any known repeating patterns in the data to assist the algorithm. For example, if your data includes monthly sales data that follows annual patterns, specify "12" for the period. 
+1. Click **Forecast**.
 
-This example contains quarterly data for chocolate production starting from 1971. This data appears to follow a regular yearly pattern, with production increasing from year to year. The showcase demonstrates the predicted production against the actual production over that period.
+### Interpret and validate
 
-####Forecast Iron Production
-**Iron production dataset**
+* **Raw Data Preview**: Displays the raw data from the search.
 
-This example contains monthly basic iron production in Australia starting from 1970. Although the data doesn't have a clear seasonal pattern, the short-term prediction at the end is not bad. The showcase demonstrates how the algorithm works under no clear seasonal patterns in the data.
+* **Forecast**: In shades of brown and beige, a graph displays the actual value as a solid line and the predicted value as a dotted line, surrounded by a confidence envelope. Values that fall outside the confidence envelope are outliers. A vertical line indicates where training data stops and test data begins. When the real data ends, forecasted values are displayed in shades of green.
 
-###Panels
-* **Prediction**: Shows a graph with the actual value, the predicted value, and the uncertainty of the prediction over time.
-* **Dataset Preview**: Displays the raw data.
-* **Raw Search Query**: Shows the query used to make this computation.
+    Interpretation: The larger the envelope, the less confidence we have about forecasts around that time. The size of the envelope is directly related to the specified confidence interval percentage.
+
+* **R2 Statistic**: Explains how well the model explains the variability of the result. 100% (a value of 1) means the model fits perfectly.
+
+    Interpretation: The closer the value is to 1 (100%), the better the result.
+
+* **Root Mean Squared Error**: Explains the variability of the result, which is essentially the standard deviation of the residual. The formula takes the difference between actual and predicted values, squares this value, takes an average, and then takes a square root.
+
+    Interpretation: This value can be arbitrarily large and just gives you an idea of how close or far the model is. These values only make sense within one dataset however, and shouldn't be compared to values outside of it.
+
+* **Prediction Outliers**: Shows the total number of outliers that were detected.
+
+### Refine the forecast
+After you have created a forecast, you can select a different algorithm to see whether a different choice yields better results, but the quality of the forecast mostly depends on how predictable the data is.
+
+### Deploy the forecast
+Once you have validated and refined a forecast and are satisfied with it, review the options in the Deploy Forecast section:
+* Clicking any title takes you to a new Search tab, filled out with a search query that uses all data (not just the training set).
+* Some options show different computations.
+* **Show future predictions that match specific criteria** is useful for setting up an alert. When the forecast predicts a certain value you set, you can create an alert using the conditions.

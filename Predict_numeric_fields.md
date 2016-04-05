@@ -1,90 +1,60 @@
-# Predict Numeric Fields
+# Predict Numeric Fields assistant
 
-[[/images/showcase_linear_regression.png|width=200px]] 
+[[/images/showcase_linear_regression.png|width=200px]]
 
-Predict Numeric Fields showcase performs a prediction on numeric values, using an algorithm commonly called Linear Regression, which fits a line to the data. Such models are useful for determining to what extent certain peripheral factors contribute to a particular metric result. Once the regression model is computed, you can use these peripheral values to make a prediction on the metric result.
+The Predict Numeric Fields assistant performs a prediction on numeric values, using an algorithm commonly called Linear Regression, which fits a line to the data. Such models are useful for determining to what extent certain peripheral factors contribute to a particular metric result. Once the regression model is computed, you can use these peripheral values to make a prediction on the metric result.
 
-###Algorithm
+### Algorithm
 * Linear Regression
 
-###Showcase examples
+### Workflow
 
-####Predict Median House Value
-**Housing dataset**
+To predict numeric fields, you must fit and train a model. The basic steps are as follows:
 
-In this example, given 1993 Boston housing data, we model the value of a house in relation to factors such as crime rate, neighborhood zoning, pollution, age of the housing unit, number of rooms, tax rate, and school situation. 
+1. Enter a search to retrieve your data, then click the search button to run it.
+1. Select the numeric field you want to predict. This list of fields is populated by the search you just ran.
+1. Select a combination of fields you want to use for predicting the numeric field. This list contains all of the fields from your search except for the field you selected to predict.
+1. Specify how much of your data to use for training (fitting the data model) versus testing (validating the model afterwards). The data is divided randomly into two groups. The default split is 50/50.
+1. Name the model. This name and the settings you select are saved in the history.
+1. Click **Fit Model**.
 
-The abrevations in the data set are:
-* CRIM: The per capita crime rate by town.
-* ZN: The proportion of residential land zoned for lots over 25,000 square feet. 
-* INDUS: The proportion of non-retail business acres per town.
-* CHAS: Charles River dummy variable (= 1 if tract bounds river; 0 otherwise).
-* NOX: The nitric oxides concentration (parts per 10 million).
-* RM: The average number of rooms per dwelling.
-* AGE: The proportion of owner-occupied units built prior to 1940.
-* DIS: The weighted distances to five Boston employment centers.
-* RAD: The index of accessibility to radial highways.
-* TAX: The full-value property-tax rate per $10,000.
-* PTRATIO: The pupil-teacher ratio by town.
-* LSTAT: The percentage of lower status of the population.
-* MEDV: Median value of owner-occupied homes in $1000's.
+### Interpret and validate
 
-The Fit Model Parameter Summary pane shows the correlation between certain factors and the median home value in a neighborhood. Some positive affects are the location (whether near the Charles River), the number of rooms in the house, and the pupil to teacher ratio. Housing prices decline with the status of the population.
+After you fit the model, review the Validate Model section to see how well the model predicted the numeric field.
 
-####Predict Baseball Runs
-**Baseball statistics dataset**
+* **Raw Data Preview**: Displays the raw data from the search.
 
-This example contains hitting statistics for each player per season over roughly 150 years of professional baseball, though the showcase uses only data since 2000. These baseball statistics are commonly known: runs (R), hits (H), doubles, triples, home runs, steals (SB), caught stealing (CS), grounded into double plays (GIDP), sacrifice hits (SH, or _bunts_), sacrifice flies (SF), walks (BB, or _bases on balls_), intentional walks (IBB), and other outs.
+* **Actual vs. Predicted Scatter Plot**: Shows the predicted value (the yellow line) against the raw actual values (blue dots) for the field you chose to predict. Hover on the blue dots to see actual values.
 
-The data is first summed to compile these statistics for each team in a given year. We then determine how much second order statistics (like singles, doubles, triples, home runs (HR), outs, double plays (GIDP), bunts (SH), sacrifice flies (SF)) factor into creating the primary statistic (runs scored (R)). The result is a formula that says to what extent individual statistics tend to contribute to runs scored, and can be used to estimate a player's individual offensive contribution in runs.
+    Interpretation: The yellow line showing the "perfect" result generally isn't attainable, but the closer the points are to the line, the better the model.
 
-Looking at the Fit Model Parameter Summary, where the regression coefficients are located, we see some interesting results, such as:
-* Bunting (denoted as SH) on average has a negative impact on runs scored.
-* The stolen base and caught stealing coefficients imply that one needs to steal bases at a 68% rate to break even in runs scored.
-* Intentional walks appear to have a negative impact on runs scored.
+* **Residuals Histogram**: Displays a histogram of the difference between the actual values (the yellow line) and the predicted values (the blue bars). Hover over the blue bars to see the residual error (different between the actual and predicted result) and sample count (the number of results with this error).
 
-####Predict App Usage from Other Apps
-**Apps dataset**
+    Interpretation: In a perfect world all the residuals would be zero. In reality, the residuals probably end on a bell curve that is ideally clustered tightly around zero.
 
-This example contains a dataset of app usage for a particular company. Remote logins would seem to affected by the use of these apps, so we run a linear regression of RemoteAccess against all other app usage. The results show that the Webmail and CRM apps coincide with remote logins, while the HR App has a negative affect on logins.
+* **R2 Statistic**: Explains how well the model explains the variability of the result. 100% (a value of 1) means the model fits perfectly.
 
-###Panels
-* **Dataset Prevew**: Displays the raw data.
-* **Actual vs. Predicted Scatter Plot**: Shows the predicted values against the raw actual values for the field chosen to predict, as well as the line showing the "perfect" result, which generally isn't attainable.
-* **Residuals Histogram**: Displays a histogram of the difference between the actual values and the predicted values. In a perfect world all the residuals would be zero. In reality, the residuals probably end on a bell curve that is ideally tight around zero.
-* **R2 Statistic**: Explains how well the model explains the variability of the result. 100% means the model fits perfectly.
-* **Root Mean Squared Error**: Explains the variability of the result, which is essentially the standard deviation of the residual.
-* **Fit Model Parameter Summary**: Displays the coefficients associated with each variable in the regression model. A relatively high coefficient value shows a high association of that variable with the result. A negative value shows a negative correlation.
-* **Actual vs Predicted Overlay**: Shows the actual values against the predicted values, in sequence.
-* **Residuals**: Shows the residual values, in sequence.
+    Interpretation: The closer the value is to 1 (100%), the better the result.
 
+* **Root Mean Squared Error**: Explains the variability of the result, which is essentially the standard deviation of the residual. The formula takes the difference between actual and predicted values, squares this value, takes an average, and then takes a square root.
 
+    Interpretation: This value can be arbitrarily large and just gives you an idea of how close or far the model is. These values only make sense within one dataset however, and shouldn't be compared to values outside of it.
 
+* **Fit Model Parameters Summary**: Displays the coefficients associated with each variable in the regression model. A relatively high coefficient value shows a high association of that variable with the result. A negative value shows a negative correlation.
 
+* **Actual vs. Predicted Overlay**: Shows the actual values against the predicted values, in sequence.
 
+* **Residuals**: Shows the residual (difference between predicted and actual) values, in sequence.
 
+### Refine the model
 
+After you have validated the model, the way to refine the model is by adjusting which fields you use to predict the numeric field and fit the model again:
+* Remove fields that might generate a distraction.
+* Try adding more fields. In the **Load Existing Settings** tab, which displays a history of models you have fitted, sort by the R2 statistic to see which combination of fields yielded the best results.
 
+### Deploy the model
 
-
-<!--
-**Input requirements**
-
-    [The fields, formats, number of events, etc. for those providing data via their own search.]
-
-**Parameters**
-
-    Describe what the parameters mean and what valid values are
-
-**Use cases**
-
-    Describe the use cases that each panel could be used for (e.g., coefficients in lin reg give a sense of the relative importance of the fields in making predictions)
-
-**Exit points**
-
-    Describe the exit points of the showcase (e.g., Train Model in Search) and what they do
-
-**Complex analysis**
-
-How showcase activities might be pipelined together to create complex analytics
--->
+Once you have validated and refined a model and are satisfied with it, review the options in the Deploy Model section:
+* Clicking any title takes you to a new Search tab, filled out with a search query that uses all data (not just the training set).
+* **Fit Model in Search** shows you the search query that was used to fit the model. For example, you could use this same query on a different data set.
+* Some options show interesting data, such as coefficients.

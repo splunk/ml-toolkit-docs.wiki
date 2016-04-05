@@ -1,5 +1,17 @@
 # Release notes
 
+## Version 1.0.0
+#### What's new
+* First GA release of the Machine Learning Toolkit and Showcase app.
+
+#### Known issues
+* When you upgrade the Machine Learning Toolkit and Showcase app, Splunk Enterprise might cache some JavaScript assets. If the app malfunctions after upgrading it, open *http://\<your_search_head\>/en-US/_bump*  in your browser and click **Bump version** to reload the assets.
+
+
+#### Fixed issues
+* The Machine Learning Toolkit and Showcase app generates large knowledge bundles, which can use a lot of disk space and might cause replication issues.
+
+
 ## Version 0.9.2
 #### What's new
 * Classification statistics are now computed in the Splunk Search Processing Language (SPL) with a macro. Drilldown links from the **Predict Categorical Fields** showcase go to searches that use this macro.
