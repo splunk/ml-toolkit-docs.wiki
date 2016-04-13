@@ -3,6 +3,8 @@
 ## Version 1.0.0
 #### What's new
 * First GA release of the Machine Learning Toolkit and Showcase app.
+* You are no longer limited to training on 50,000 events.
+* The app now supports search head clustering.
 
 #### Known issues
 * When you upgrade the Machine Learning Toolkit and Showcase app, Splunk Enterprise might cache some JavaScript assets. If the app malfunctions after upgrading it, open *http://\<your_search_head\>/en-US/_bump*  in your browser and click **Bump version** to reload the assets.
@@ -10,7 +12,7 @@
 
 #### Fixed issues
 * The Machine Learning Toolkit and Showcase app generates large knowledge bundles, which can use a lot of disk space and might cause replication issues.
-
+* All showcase dashboards using the fit command have a limit of 50,000 input events.
 
 ## Version 0.9.2
 #### What's new
