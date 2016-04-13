@@ -8,7 +8,7 @@ Each assistant includes end-to-end examples with datasets, plus the ability to a
 
 The Machine Learning Toolkit and Showcase App requires the following: 
 
-* Splunk Enterprise 6.4 or later ([download](http://www.splunk.com/en_us/products/splunk-enterprise.html)).
+* Splunk Enterprise 6.4 or later for search heads ([download](http://www.splunk.com/en_us/products/splunk-enterprise.html)).
 
 * The Python for Scientific Computing Add-on. Download the appropriate version for your Splunk deployment here:
 
