@@ -6,7 +6,7 @@ The Showcase contains the following examples, grouped by analytic.
 
 | Example | Dataset | Description |
 |---------|---------|-------------|
-| Predict Server Power Consumption | Server power (server_power.csv) | Predicts median home value in a region based on housing value-related predictor fields.|
+| Predict Server Power Consumption | Server power (server_power.csv) | Predicts the power usage of a machine based on other metrics such as CPU utilization and memory transactions.|
 | Predict App Usage from Other Apps | App statistics (apps.csv) | Predicts the VPN usage of employees based on the frequency of use of other apps.|
 | Predict Median House Value | Housing (housing.csv) | Predicts median home value in a region based on housing value-related predictor fields.|
 | Predict the Energy Output of a Power Plant | Power plant humidity (power_plant.csv) | Predicts the power output of the power plant given other measured variables, such as ambient temperature and humidity.|
@@ -52,7 +52,7 @@ The Showcase contains the following examples, grouped by analytic.
 |---------|---------|-------------|
 | Forecast Internet Traffic | Internet traffic (internet_traffic.csv) | Forecasts the peak and off-peak times of internet usage given a few full cycles of internet traffic history.|
 | Forecast the Number of Employee Logins | Employee logins (logins.csv) | Forecasts the number of logins by hour.|
-| Forecast Monthly Sales for a Souvenir Shop | Souvenir sales (souvenir_sales.csv) | Forecasts the number of logins by hour.|
+| Forecast Monthly Sales for a Souvenir Shop | Souvenir sales (souvenir_sales.csv) | Forecasts the number of souvenir sales by month.|
 | Forecast the Number of Bluetooth Devices | Bluetooth devices (bluetooth.csv) | Forecasts the number of distinct Bluetooth contacts that are made to the access points placed in the busiest lecture halls on the campus of the National University of Singapore.|
 
 ## Cluster Events
